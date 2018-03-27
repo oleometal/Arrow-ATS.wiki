@@ -1,4 +1,6 @@
 # AP1K4
 pag 161 del manual electrico
-![retardo](https://photos.app.goo.gl/R4Q81cF7IC4obieN2)
-Al energizar los servopack se produce un retardo de unos cuantos segundos 
+
+***
+Al energizar los servopack se produce un ![retardo](https://photos.app.goo.gl/kdTFnT8S5Txj8RrN2) de unos cuantos segundos 
+***
