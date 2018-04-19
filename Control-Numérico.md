@@ -41,3 +41,29 @@ Pin Arduino7|Cable|ID
 18⬅|CN114|I.104
 
 (➡ OUTPUT), (⬅ INPUT)
+
+# Arduino2 
+* Ubicacion +A Armario
+* MAC: C4:93:00:04:0E:74
+* IP: 192.168.0.89
+
+Pin Arduino2|Cable|ID
+------------|-----|---
+2➡|BH24|
+3➡|VC13|
+4➡|BH23|
+5➡|WG13|
+6➡|BH13|
+7➡|BH14|
+8➡|AS15,AS16|
+9➡|VB52|
+10➡|SC15|
+11➡|AG113,AP12|
+➡||
+➡||
+➡||
+➡||
+➡||
+➡||
+➡||
+➡||
