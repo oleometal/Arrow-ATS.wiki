@@ -1,0 +1,3 @@
+Antes de calibrar los ejes, en modo manual estos podrán moverse lento con un pequeño rango de velocidad en el jog, si alcanza un limite físico el controlador debe mandar una alerta de sobre recorrido , el eje se detiene y solo permite movimiento en dirección contraria para salir del sobre recorrido.
+
+Después de la Calibración los ejes no pierden su posision aunque se ponga el paro de emergencia y  
