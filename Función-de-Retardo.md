@@ -1,4 +1,4 @@
- Al energizar los servopack se produce un retardo de unos cuantos segundos se puede tomar la señal de [/S-RDY-](https://github.com/oleometal/Arrow-ATS/wiki/Servopack's#servopack-uy1u1) para saber cuando los servos estan listos.
+ Al energizar los servopack se produce un retardo de unos cuantos segundos se puede tomar la señal de [/S-RDY-](https://github.com/oleometal/Arrow-ATS/wiki/Servopack's#servopack-ux1u1) para saber cuando los servos estan listos.
 
 ## AP1K4
 pag 161 del manual electrico
