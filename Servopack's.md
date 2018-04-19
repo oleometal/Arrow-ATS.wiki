@@ -3,7 +3,7 @@ para las conexiones de las salidas ALO1, ALO2, ALO3, se usara una linea directa 
 
 # Servopack UX1U1
 
-Conexión CN1 del Servopack UX1U1 | Conexión al Rele | Conexión a los pines de Arduino8, MAC: C4:93:00:04:0E:FB
+Conexión CN1, Pines del Servopack UX1U1 | Conexión al Rele | Conexión a los pines de Arduino8, MAC: C4:93:00:04:0E:FB
 -------------------------------- | ---------------- | -------------------
 32            ➡                  |     ➡  8  ➡      |      ➡     8
 28            ➡                  |     ➡  7  ➡      |      ➡     9
@@ -23,7 +23,7 @@ UX1W3,Azul    ➡                  |     ➡  4  ➡      |      ➡     12 Limi
 
 # Servopack UY1U1
 
-Conexión CN1 del Servopack UY1U1 | Conexión al Rele | Conexión a los pines de Arduino8, MAC: C4:93:00:04:0E:FB
+Conexión CN1, Pines del Servopack UY1U1 | Conexión al Rele | Conexión a los pines de Arduino8, MAC: C4:93:00:04:0E:FB
 -------------------------------- | ---------------- | -------------------
 33            ➡                  |        ➡         |      ➡     15
 
