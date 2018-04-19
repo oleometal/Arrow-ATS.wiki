@@ -7,9 +7,24 @@ Conexión CN1 del Servopack UX1U1 | Conexión al Rele | Conexión a los pines de
 -------------------------------- | ---------------- | -------------------
 32            ➡                  |     ➡  8  ➡      |      ➡     8
 28            ➡                  |     ➡  7  ➡      |      ➡     9
-            30     ➡             |     ➡  6  ➡      |      ➡     10
-            
-    3     ⬅          | $5               | $50000
+30            ➡                  |     ➡  6  ➡      |      ➡     10
+33            ➡                  |        ➡         |      ➡     2
+34            ➡                  |        ➡         |      ➡     GND
+35            ➡                  |        ➡         |      ➡     3
+36            ➡                  |        ➡         |      ➡     GND
+19            ➡                  |        ➡         |      ➡     4
+20            ➡                  |        ➡         |      ➡     GND
+37            ➡                  |        ➡         |      ➡     5
+38            ➡                  |        ➡         |      ➡     6
+39            ➡                  |        ➡         |      ➡     7
+26            ➡                  |     ➡  5  ➡      |      ➡     11
+UX1W3,Azul    ➡                  |     ➡  4  ➡      |      ➡     12 Limite Home X
+41            ⬅                  |     ⬅  3  ⬅      |      ⬅     14
 
+# Servopack UY1U1
+
+Conexión CN1 del Servopack UY1U1 | Conexión al Rele | Conexión a los pines de Arduino4
+-------------------------------- | ---------------- | -------------------
+33            ➡                  |        ➡         |      ➡     15
 
 
