@@ -3,9 +3,13 @@ para las conexiones de las salidas ALO1, ALO2, ALO3, se usara una linea directa 
 
 # Servopack UX1U1
 
-Conexión CN1 del Servopack UX1U1 | Conexión al Rele | Conexion a los pines de Arduino4
+Conexión CN1 del Servopack UX1U1 | Conexión al Rele | Conexión a los pines de Arduino4
 -------------------------------- | ---------------- | -------------------
-32     ➡        |     ➡  8  ➡      |      ➡     8
-28     ➡        |      7  ➡        |         $320
-3     ⬅          | $5               | $50000
+32            ➡                  |     ➡  8  ➡      |      ➡     8
+28            ➡                  |     ➡  7  ➡      |      ➡     9
+            30     ➡             |     ➡  6  ➡      |      ➡     10
+            
+    3     ⬅          | $5               | $50000
+
+
 
