@@ -100,5 +100,15 @@ A2|Digital input|AP161|I.29|EMERGENCY CIRCUIT|X AXIS RESISTOR OK
 29|Digital output|SA15|O.0|ELECTROSPINDLE 1|**_ELECTROSPINDLE 1 ENABLING_**
 28|Digital output|BB211|O.12|RH AREA 2 STOPS|START 3/7
 30|Digital input|WD36|I.14|CENTRAL CONTACT MATS|CENTRAL SAFETY MAT
-31|SA11|
+31|Digital input|SA11|I.8|ELECTROSPINDLE 1|ELECTROSPINDLE 1 THERMOMAG. SW.
+32|Digital input|WD16|I.3|RIGHT CONTACT MATS|RH SAFETY MAT
+33|Digital input|WD26|I.4|LEFT CONTACT MATS|LH SAFETY MAT
 
+# Arduino4 
+* Ubicacion +F Mesa Derecha
+* MAC: 
+* IP: 
+
+Pin Arduino4|Tipo|Cable|ID|Grupo|Función
+------------|----|-----|--|-----|--------
+12|Digital output|BF21|
