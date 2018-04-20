@@ -147,4 +147,11 @@ Pin Arduino4|Tipo|Cable|ID|Grupo|Función
 
 Pin Arduino4|Tipo|Cable|ID|Grupo|Función
 ------------|----|-----|--|-----|--------
-A0|
+2|Digital output|
+3|Digital output|
+4|Digital output|
+5|Digital output|
+6|Digital output|
+7|Digital output|
+8|Digital output|
+9|Digital output|
