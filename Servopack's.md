@@ -28,11 +28,12 @@ Digital input|12|nulo|/SIGN|Mechatrolink|Reference pulse input|TinyG1
 Digital input|13|nulo|PL2|Mechatrolink|Open-collector reference power supply|nulo
 Digital input|14|nulo|/CLR|Mechatrolink|Positional error pulse clear input|nulo
 Digital input|15|nulo|CLR|Mechatrolink|Positional error pulse clear input|nulo
+Digital input|18|nulo|PL3|Mechatrolink|Open-collector reference power supply|nulo
 Digital input|40|NULO|/S-ON|Mechatrolink|Servo ON|34 Arduino2
 Digital input|41|UX12|/P-CON|Mechatrolink|Function selected by parameter.|14 Arduino8
 Digital input|42|UX13|P-OT|Mechatrolink|Forward run prohibited|NULO
 Digital input|43|UX14|N-OT|Mechatrolink|Reverse run prohibited|NULO
-Digital input|44|WQ12|/ALM-RST|Mechatrolink|Alarm reset: Releases the servo alarm state.|POR VERIFICAR??
+Digital input|44|WQ12|/ALM-RST|Mechatrolink|Alarm reset: Releases the servo alarm state.|POR VERIFICAR!!
 Digital input|45|NULO|/P-CL|Mechatrolink|Function selected by parameter.|NULO
 Digital input|46|NULO|/N-CL|Mechatrolink|Function selected by parameter.|NULO
 Digital input|47|AG10|0V|Mechatrolink|Control power supply input|NULO
