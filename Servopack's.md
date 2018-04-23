@@ -15,8 +15,10 @@ Digital output|37|ALO1|Mechatrolink|Alarm code output|5 Arduino8
 Digital output|38|ALO2|Mechatrolink|Alarm code output|6 Arduino8
 Digital output|39|ALO3|Mechatrolink|Alarm code output|7 Arduino8
 Digital output|26|/COIN-|Mechatrolink|Positioning completed|11 Arduino8
+Digital input|40|/S-ON|Mechatrolink|Servo ON|34 Arduino2
 Digital input|41|/P-CON|Mechatrolink|Function selected by parameter.|14 Arduino8
-Digital input|40|/S-ON|Mechatrolink|Servo ON|34 Arduino2 
+Digital input|42|P-OT|Mechatrolink|Forward run prohibited|NULO
+
 
 # Servopack UY1U1
 
