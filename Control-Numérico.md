@@ -13,6 +13,8 @@ Las siguientes salidas reemplazan al protocolo mechatrolink.
 
 Lista de I/O [Arduino2](https://github.com/oleometal/Arrow-ATS/wiki/Arduino2)
 
+Lista de I/O [Arduino3](https://github.com/oleometal/Arrow-ATS/wiki/Arduino3)
+
 Lista de I/O [Arduino4](https://github.com/oleometal/Arrow-ATS/wiki/Arduino4)
 
 Lista de I/O [Arduino5](https://github.com/oleometal/Arrow-ATS/wiki/Arduino5)
