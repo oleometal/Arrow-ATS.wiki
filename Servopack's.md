@@ -7,9 +7,9 @@ para las conexiones de las salidas ALO1, ALO2, ALO3, se usara una linea directa 
 
 # Servopack UX1U1
 
-Tipo|Nombre de Señal|Pin del Servopack UX1U1|Conexión a los pines de [Arduino8](https://github.com/oleometal/Arrow-ATS/wiki/Arduino8)
-----|---------------|---------------------- | -------------------------------
-Digital output|ALM- |    32      |               8
+Tipo|ID|Pin|Nombre de Señal|Grupo|Función|Conexión a los pines de [Arduino8](https://github.com/oleometal/Arrow-ATS/wiki/Arduino8)
+----|--|---|---------------|---- |-------|-----------------------
+Digital output|nulo|32|ALM- |Mechatrolink| Servo alarm: Turns OFF when an error is detected.|8
 Digital output|/TGON-          |    28  ➡                |     ➡  7  ➡      |      ➡     9
 Digital output|/S-RDY-         |    30  ➡                |     ➡  6  ➡      |      ➡     10
 Digital output|PAO             |    33  ➡                |        ➡         |      ➡     2
