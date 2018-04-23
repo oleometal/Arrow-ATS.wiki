@@ -1,6 +1,6 @@
 # Servopack UX1U1
 
-Tipo|Pin|Cable|Nombre de Señal|Grupo|Función|Conexión a pines de los Arduinos
+Tipo|Pin|Cable|Nombre de Señal|Grupo|Función|Conexión I/O
 ----|---|-----|---------------|---- |-------|-----------------------
 Digital output|32|NULO|ALM- |Mechatrolink|Turns OFF when an error is detected|8 Arduino8
 Digital output|28|NULO|/TGON-| Mechatrolink|Detects when the servomotor is rotating|9 Arduino8
