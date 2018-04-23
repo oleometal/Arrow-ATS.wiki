@@ -15,10 +15,17 @@ Digital output|37|NULO|ALO1|Mechatrolink|Alarm code output|5 Arduino8
 Digital output|38|NULO|ALO2|Mechatrolink|Alarm code output|6 Arduino8
 Digital output|39|NULO|ALO3|Mechatrolink|Alarm code output|7 Arduino8
 Digital output|26|NULO|/COIN-|Mechatrolink|Positioning completed|11 Arduino8
+Digital input|3|NULO|PL1|Mechatrolink|+12 V pull-up power|nulo
+Digital input|4|NULO|SEN|Mechatrolink|Initial data request signal when using an absolute encoder|nulo
+Digital input|5|NULO|V-REF|Mechatrolink|Speed reference speed input|nulo
+Digital input|6|NULO|SG|Mechatrolink|Speed reference speed input|nulo
 Digital input|7|NULO|PULS|Mechatrolink|Reference pulse input|TinyG1
 Digital input|8|NULO|/PULS|Mechatrolink|Reference pulse input|TinyG1
+Digital input|9|NULO|T-REF|Mechatrolink|Torque reference input|nulo
+Digital input|10|NULO|SG|Mechatrolink|Torque reference input|nulo
 Digital input|11|nulo|SIGN|Mechatrolink|Reference pulse input|TinyG1
 Digital input|12|nulo|/SIGN|Mechatrolink|Reference pulse input|TinyG1
+Digital input|13|nulo|PL2|Mechatrolink|Open-collector reference power supply|nulo
 Digital input|14|nulo|/CLR|Mechatrolink|Positional error pulse clear input|nulo
 Digital input|15|nulo|CLR|Mechatrolink|Positional error pulse clear input|nulo
 Digital input|40|NULO|/S-ON|Mechatrolink|Servo ON|34 Arduino2
