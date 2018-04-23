@@ -1,2 +1,2 @@
-* Leer [ALM+](https://github.com/oleometal/Arrow-ATS/wiki/Servopack's#servopack-salidas) si el servo esta en alarma
+* Leer [ALM-](https://github.com/oleometal/Arrow-ATS/wiki/Servopack's#servopack-salidas) si el servo esta en alarma
 * Leer [ALO1, ALO2, ALO3,](https://github.com/oleometal/Arrow-ATS/wiki/Servopack's#servopack-salidas) si hay error o no
