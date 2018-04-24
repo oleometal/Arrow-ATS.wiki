@@ -1,2 +1,5 @@
+validar el circuito de emergencia
 
-Lista de I/O [Arduino2](https://github.com/oleometal/Arrow-ATS/wiki/Arduino2)
+validarlos ID: I.22, I.27, I.18, [[I/O|Arduino2]]
+
+validar [[I.326|Arduino8]], [[I.328|Arduino8]], [[I.332|Arduino8]], [[I.333|Arduino8]], [[I.334|Arduino8]]
