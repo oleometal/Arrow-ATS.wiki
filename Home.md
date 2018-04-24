@@ -4,3 +4,5 @@ Welcome to the cnc wiki!
 1.  despues de validar los I/O una segunda barrida se realiza incluyendo [eje X](https://github.com/oleometal/Arrow-ATS/wiki/Eje-X),los demás ejes y el variador.
 * Leer [I.326](https://github.com/oleometal/Arrow-ATS/wiki/Arduino8) si el servo esta en alarma
 * Leer si hay error o no para las conexiones de las salidas [ALO1, ALO2, ALO3,](https://github.com/oleometal/Arrow-ATS/wiki/Servopack's#servopack-salidas) se usara una linea directa hacia el [Arduino8](https://github.com/oleometal/Arrow-ATS/wiki/Arduino8) y en el codigo se usara el pin como `INPUT_PULLUP `
+
+[[my internal link|internal-ref]] 
