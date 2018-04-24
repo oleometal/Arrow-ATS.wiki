@@ -8,12 +8,3 @@ Diagrama de Conexiones del Control Numérico.
 * Leer si hay error o no para las conexiones de las salidas [ALO1, ALO2, ALO3,](https://github.com/oleometal/Arrow-ATS/wiki/Servopack's#servopack-salidas) se usara una linea directa hacia el [Arduino8](https://github.com/oleometal/Arrow-ATS/wiki/Arduino8) y en el codigo se usara el pin como INPUT_PULLUP 
 
 
-Lista de I/O [Arduino2](https://github.com/oleometal/Arrow-ATS/wiki/Arduino2)
-
-Lista de I/O [Arduino3](https://github.com/oleometal/Arrow-ATS/wiki/Arduino3)
-
-Lista de I/O [Arduino4](https://github.com/oleometal/Arrow-ATS/wiki/Arduino4)
-
-Lista de I/O [Arduino5](https://github.com/oleometal/Arrow-ATS/wiki/Arduino5)
-
-Lista de I/O [Arduino7](https://github.com/oleometal/Arrow-ATS/wiki/Arduino7)
