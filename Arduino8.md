@@ -18,3 +18,4 @@ Digital input|I.335|11|Rele 5|Mechatrolink|Positioning completed
 Digital input|I.336|12|Rele 4,UX1W3,Azul|Mechatrolink|Interruptor de Calibración Servopack UX1U1
 Digital output|O.332|14|Rele 3|Mechatrolink|Función Seleccionada por parámetro
 Digital input|I.337|15|Conexión directa hacia [Servopack UX1W1](https://github.com/oleometal/Arrow-ATS/wiki/Eje-X) 5V.|Mechatrolink|Phase-A signal
+
