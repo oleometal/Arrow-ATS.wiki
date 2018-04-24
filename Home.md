@@ -5,4 +5,5 @@ Welcome to the cnc wiki!
 * Leer [I.326](https://github.com/oleometal/Arrow-ATS/wiki/Arduino8) si el servo esta en alarma
 * Leer si hay error o no para las conexiones de las salidas [ALO1, ALO2, ALO3,](https://github.com/oleometal/Arrow-ATS/wiki/Servopack's#servopack-salidas) se usara una linea directa hacia el [Arduino8](https://github.com/oleometal/Arrow-ATS/wiki/Arduino8) y en el codigo se usara el pin como `INPUT_PULLUP `
 
-[[my internal link|internal-ref]] 
+[[my internal link|Arduino8]] 
+[GitHub]
