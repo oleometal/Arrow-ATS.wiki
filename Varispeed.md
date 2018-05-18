@@ -1,7 +1,7 @@
 
-Type                  |No.|Signal Name             |Function                                   |Signal Level
-----------------------|---|------------------------|-------------------------------------------|------------
-Sequence input signals|1 |Forward run/stop command|Forward run when CLOSED; stopped when OPEN.|24 DC,8 mA Photocoupler isolation
-Sequence input signals|2 |Reverse run/stop command|Reverse run when CLOSED; stopped when OPEN.|24 DC,8 mA Photocoupler isolation 
-Sequence input signals|3 |External |Fault when CLOSED; normal wh|Multi-function |24 DC,Photocoupler isolation 
-----------------------|---|--------|----------------------------|---------------|------------                
+Type |No.|Signal Name|Function         |                          |Signal Level
+-----|---|-----------|------------------|-------------------------|------------
+input|1  |Forward run|Forward run when CLOSED; stopped when OPEN.| 0|24 DC,8 mA Photocoupler isolation
+input|2  |Reverse run         |Reverse run when CLOSED; stopped when OPEN.|24 DC,8 mA Photocoupler isolation 
+input|3  |External fault input|Fault when CLOSED; normal wh|Multi-function |24 DC,Photocoupler isolation 
+             
