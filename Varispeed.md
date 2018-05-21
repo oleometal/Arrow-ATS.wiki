@@ -21,7 +21,12 @@
   </tr>
     <tr>
     <td>3</td>
-    <td>J</td>
+    <td>External fault input</td>
     <td>K</td>
     </tr>
+  <tr>
+    <td>4</td>
+    <td>R</td>
+    <td>T</td>
+  </tr>
 </table>
