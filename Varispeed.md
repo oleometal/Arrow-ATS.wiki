@@ -8,11 +8,11 @@
     <th>Signal Level</th>
   </tr>
   <tr>
-    <td rowspan="9">Sequence input signals</td>
+    <td rowspan="13">Sequence input signals</td>
     <td>1</td>
     <td>Forward run/stop command</td>
     <td>Forward run when CLOSED; stopped when OPEN.</td>
-    <td rowspan=9>24 VDC, 8 mA Photocoupler isolation
+    <td rowspan=13>24 VDC, 8 mA Photocoupler isolation
   </tr>
   <tr>
     <td>2</td>
@@ -22,11 +22,40 @@
     <tr>
     <td>3</td>
     <td>External fault input</td>
-    <td>K</td>
+    <td>Fault when CLOSED; normal when OPEN.</td>
     </tr>
   <tr>
     <td>4</td>
-    <td>R</td>
-    <td>T</td>
+    <td>Fault reset</td>
+    <td>Reset when CLOSED</td>
   </tr>
+  <tr>
+    <td>5</td>
+    <td>Multi-step speed reference 1 (Master/auxiliary switch)</td>
+    <td>Auxiliary frequency reference when CLOSED.</td>
+  <tr/> 
+  <tr>
+    <td>6</td>
+    <td>Multi-step speed reference 2</td>
+    <td>Multi-step setting 2 when CLOSED.</td> 
+  <tr/>
+  <tr>
+    <td>7</td>
+    <td>Jog frequency reference</td>
+    <td>Jog run when CLOSED.</td>
+  <tr/>
+  <tr>
+    <td>8</td>
+    <td>External baseblock</td>
+    <td>Inverter output stopped when CLOSED.</td>
+  <tr/>
+  <tr>
+    <td>11</td>
+    <td>Sequence input common</td>
+    <td>-</td>
+  <tr/>
+  <tr>
+    <td rowspan="9">Analog input signals</td>
+    <td>15</td>
+  <tr/>
 </table>
