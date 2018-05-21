@@ -116,4 +116,53 @@
     <td>Zero level (b2-01) or below when CLOSED</td>
     <td>Open-collector output 50 mA max. at 48 V*</td>
   </tr>
+  <tr>
+    <td>26</td>
+    <td>Speed agree detection</td>
+    <td>Within ±2 Hz of set frequency when CLOSED.</td>
+    <td>Open-collector output 50 mA max. at 48 V*</td>
+  </tr>
+   <tr>
+    <td>27</td>
+    <td>Open-collector output common</td>
+    <td>-</td>
+    <td>Open-collector output 50 mA max. at 48 V*</td>
+  </tr>
+  <tr>
+    <td>18</td>
+    <td>Fault output signal (SPDT)</td>
+    <td>Fault when CLOSED across 18 and 20 Fault when OPEN across 19 and 20</td>
+    <td>Dry contacts Contact capacity: 1 A max.max at 250 VAC 1 A max. at 30 VDC</td>
+  </tr>
+   <tr>
+    <td>19</td>
+    <td>Fault output signal (SPDT)</td>
+    <td>Fault when CLOSED across 18 and 20 Fault when OPEN across 19 and 20</td>
+    <td>Dry contacts Contact capacity: 1 A max.max at 250 VAC 1 A max. at 30 VDC</td>
+  </tr>
+   <tr>
+    <td>20</td>
+    <td>Fault output signal (SPDT)</td>
+    <td>Fault when CLOSED across 18 and 20 Fault when OPEN across 19 and 20</td>
+    <td>Dry contacts Contact capacity: 1 A max.max at 250 VAC 1 A max. at 30 VDC</td>
+  </tr>
+  <tr>
+    <td rowspan=3>Analog output signals</td>  
+    <td>21</td>
+    <td>Frequency output</td>
+    <td>0 to 10 V/100% frequency</td>
+    <td>0 to ± 10 V max. ± 5% 2 mA max.</td>
+  </tr>
+  <tr>
+    <td>22</td>
+    <td>Common</td>
+    <td>-</td>
+    <td>0 to ± 10 V max. ± 5% 2 mA max.</td>
+  </tr>
+  <tr>
+    <td>23</td>
+    <td>Current monitor</td>
+    <td>5 V/Inverter’s rated current</td>
+    <td>0 to ± 10 V max. ± 5% 2 mA max.</td>
+  </tr>
 </table>
