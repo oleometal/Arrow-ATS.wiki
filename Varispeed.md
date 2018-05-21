@@ -55,7 +55,7 @@
     <td>-</td>
   </tr>
   <tr>
-    <td rowspan="9">Analog input signals</td>
+    <td rowspan="7">Analog input signals</td>
     <td>15</td>
     <td>15 V power output</td>
     <td>15 V power supply for analog references</td>
@@ -69,8 +69,32 @@
   </tr>
   <tr>
     <td>13</td>
-    <td>Master speed frequence refereference</td>
+    <td>Master speed frequence reference</td>
     <td>−10 to 10 V/−100% to 100% 0 to 10 V/100%</td>
     <td>−10 to 10 V (20 kΩ),0 to 10 V (20 kΩ)</td>
+  </tr>
+  <tr>
+    <td>14</td>
+    <td>Master speed frequence reference</td>
+    <td>4 to 20 mA/100%, −10 to +10 V/−100% to 100% 0 to +10 V/100%</td>
+    <td>4 to 20 mA (250 Ω)</td>
+  </tr>
+  <tr>
+    <td>16</td>
+    <td>Multi-function analog input</td>
+    <td>−10 to 10 V/−100% to 100% 0 to 10 V/100%</td>
+    <td>−10 to 10 V (20 kΩ), 0 to 10 V (20 kΩ)</td>
+  </tr>
+  <tr>
+    <td>17</td>
+    <td>Control common</td>
+    <td>-</td>
+    <td>-</td>
+  </tr>
+  <tr>
+    <td>12</td>
+    <td>Shield wire, optional ground line connection point</td>
+    <td>-</td>
+    <td>-</td>
   </tr>
 </table>
