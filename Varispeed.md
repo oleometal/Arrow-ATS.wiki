@@ -62,6 +62,15 @@
     <td>15 V (Max. current: 20 mA)</td>
   </tr>
   <tr>
-    <td>t</td>
+    <td>33</td>
+    <td>−15 V power output</td>
+    <td>−15 V power supply for analog references</td>
+    <td>−15 V (Max. current: 20 mA)</td>
+  </tr>
+  <tr>
+    <td>13</td>
+    <td>Master speed frequence refereference</td>
+    <td>−10 to 10 V/−100% to 100% 0 to 10 V/100%</td>
+    <td>−10 to 10 V (20 kΩ),0 to 10 V (20 kΩ)</td>
   </tr>
 </table>
