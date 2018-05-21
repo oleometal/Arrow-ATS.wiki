@@ -2,20 +2,20 @@
 <table>
           <tr>
             <th>Tipo</th>
-            <td>B</td>
-            <td rowspan="3">C</td>
-            <td>D</td>
+            <th>No.</th>
+            <th colspan="2">Function</th>
+            <th>Signal Level</th>
           </tr>
           <tr>
-            <td rowspan="2">E</td>
-            <td>F</td>
+            <td rowspan="9">Sequence input signals</td>
+            <td>1</td>
             <td rowspan="3">G</td>
           </tr>
           <tr>
-            <td>H</td>
+            <td>2</td>
           </tr>
           <tr>
-            <td>I</td>
+            <td>3</td>
             <td>J</td>
             <td>K</td>
           </tr>
