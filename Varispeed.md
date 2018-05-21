@@ -6,6 +6,7 @@
     <th>Signal Name
     <th>Function</th>
     <th>Signal Level</th>
+    <th>Conexión I/O</th>
   </tr>
   <tr>
     <td rowspan="9">Sequence input signals</td>
