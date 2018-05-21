@@ -97,4 +97,23 @@
     <td>-</td>
     <td>-</td>
   </tr>
+   <tr>
+    <td rowspan=8>Sequence output signals</td>
+    <td>9</td>
+    <td>Running signal (1NO contact)</td>
+    <td>Operating when CLOSED.</td>
+    <td>Dry contacts Contact capacity:1 A max. at 250 VAC 1 A max. at 30 VDC</td>
+  </tr>
+  <tr>
+    <td>10</td>
+    <td>Running signal (1NO contact)</td>
+    <td>Operating when CLOSED.</td>
+    <td>Dry contacts Contact capacity:1 A max. at 250 VAC 1 A max. at 30 VDC</td>
+  </tr>
+  <tr>
+    <td>25</td>
+    <td>Zero speed detection</td>
+    <td>Zero level (b2-01) or below when CLOSED</td>
+    <td>Open-collector output 50 mA max. at 48 V*</td>
+  </tr>
 </table>
