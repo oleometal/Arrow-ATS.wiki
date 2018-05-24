@@ -1,3 +1,6 @@
+al fallar un sensor en el circuito de emergencia debe presentarse una notificacion indicando los detalles.
+
+
 validar el circuito de emergencia
 
 - [ ] validarlos ID: I.22, I.27, I.18, [[I/O|Arduino2]]
