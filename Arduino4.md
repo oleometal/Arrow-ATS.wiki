@@ -1,7 +1,7 @@
 # Arduino4 
 * Ubicacion +F Mesa Derecha
-* MAC: 
-* IP: 
+* MAC: C4:93:00:04:2D:C1
+* IP: 192.168.1.89
 
 Pin Arduino4|Tipo|Cable|ID|Grupo|Función
 ------------|----|-----|--|-----|--------
