@@ -1,7 +1,7 @@
 # Arduino2 
 * Ubicacion +A Armario
 * MAC: C4:93:00:04:0E:74
-* IP: 192.168.0.89
+* IP: 192.168.1.88
 
 Pin Arduino2|Tipo|Cable|ID|Grupo|Función
 ------------|----|-----|--|-----|--------
