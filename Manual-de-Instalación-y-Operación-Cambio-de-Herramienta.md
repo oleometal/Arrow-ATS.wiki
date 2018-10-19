@@ -339,6 +339,7 @@ husillo.
 En la siguiente imagen se muestran los 3 botones de control manual de los pistones.
 Como se puede apreciar no aparece ninguno de los estados (LIBERADO -
 CONTRAIDO) por lo tanto no se han cargado correctamente.
+
 ![Figura 16 WIDGET PLC](https://github.com/oleometal/Arrow-ATS/blob/master/Documentacion/Imagenes/Figura%2016%20WIDGET%20PLC.png)
 ###### Figura 16 WIDGET PLC
 Para solucionar este problema verificar que la extensión de dominio cruzado este
