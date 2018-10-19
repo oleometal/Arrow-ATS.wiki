@@ -276,11 +276,12 @@ herramienta y cambie el estado a “Herramienta lista”.
 2. HERRAMIENTA NO EXISTE
 ![Figura 7 HERRAMIENTA NO EXISTE](https://github.com/oleometal/Arrow-ATS/blob/master/Documentacion/Imagenes/Figura%207%20HERRAMIENTA%20NO%20EXISTE.png)
 ###### Figura 7 HERRAMIENTA NO EXISTE
+
 Este mensaje indica que la herramienta que va a utilizar en el código g no
 existe y ha sido removida del carrusel herramientas. Para solucionar este
 error debe crear dicha herramienta, para esto presione el botón (+) verde
 debajo de la tabla y llene el siguiente formulario.
----
+___
 #### CONTROL DE HERRAMIENTAS
 Permite el control de los pockets y detalles de las herramientas como ser nombre,
 longitud, offset y diámetro. Todos estos datos son actualizables por el usuario y se
@@ -291,3 +292,20 @@ guardan en un archivo de configuración.
 Presionar el botón verde (+) y se le abrirá el siguiente formulario.
 ![Figura 10 NUEVA HERRAMIENTA](https://github.com/oleometal/Arrow-ATS/blob/master/Documentacion/Imagenes/Figura%20NUEVA%20HERRAMIENTA.png)
 ###### Figura 10 NUEVA HERRAMIENTA
+
+Complete todos los campos:
+● Número de herramienta
+● Posición en el pocket
+● Nombre de la herramienta
+● Longitud (milímetros)
+● Offset (milímetros)
+● Diámetro (milímetros)
+Para guardar los cambios, presione el botón guardar.
+NOTA: Solamente se pueden guardar 18 herramientas. Una por cada posición en el
+carrusel.
+___
+#### MODIFICAR UNA HERRAMIENTA
+Seleccionar la herramienta que desee modificar. Puede editar todos los campos
+como ser pocket, nombre, longitud, Offset y diámetro.
+![Figura 11 MODIFICAR HERRAMIENTA](https://github.com/oleometal/Arrow-ATS/blob/master/Documentacion/Imagenes/Figura%2011%20MODIFICAR%20HERRAMIENTA.png)
+###### Figura 11 MODIFICAR HERRAMIENTA
