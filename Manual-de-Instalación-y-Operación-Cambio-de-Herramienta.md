@@ -260,3 +260,34 @@ el código G generado por el diseñador para luego agregar las cabeceras y líne
 pausas requeridas por la plataforma chilipeppr.
 ![Figura 5 G-CODE PARSER](https://github.com/oleometal/Arrow-ATS/blob/master/Documentacion/Imagenes/Figura%205%20G-CODE%20PARSER.png)
 ###### Figura 5 G-CODE PARSER
+#### COMO USAR:
+● Arrastrar el archivo o dar click en el área negra para buscar el archivo
+generado por el diseñador.
+● Si el código g es válido el componente generara un nuevo archivo que se
+guarda en descargas. Dicho archivo estará listo para ser usado en la
+plataforma chilipeppr.
+● Si el código g no es válido aparecerán los errores de compilación.COMO SOLUCIONAR ERRORES:
+1. HERRAMIENTA NO LISTA
+![Figura 6 HERRAMIENTA NO LISTA](https://github.com/oleometal/Arrow-ATS/blob/master/Documentacion/Imagenes/Figura%206%20HERRAMIENTA%20NO%20LISTA.png)
+###### Figura 6 HERRAMIENTA NO LISTA
+Este mensaje indica que la herramienta no está lista o en mal estado. Para
+solucionar este problema vamos a la tabla de offset y verifique el estado de la
+herramienta y cambie el estado a “Herramienta lista”.
+2. HERRAMIENTA NO EXISTE
+![Figura 7 HERRAMIENTA NO EXISTE](https://github.com/oleometal/Arrow-ATS/blob/master/Documentacion/Imagenes/Figura%207%20HERRAMIENTA%20NO%20EXISTE.png)
+###### Figura 7 HERRAMIENTA NO EXISTE
+Este mensaje indica que la herramienta que va a utilizar en el código g no
+existe y ha sido removida del carrusel herramientas. Para solucionar este
+error debe crear dicha herramienta, para esto presione el botón (+) verde
+debajo de la tabla y llene el siguiente formulario.
+---
+#### CONTROL DE HERRAMIENTAS
+Permite el control de los pockets y detalles de las herramientas como ser nombre,
+longitud, offset y diámetro. Todos estos datos son actualizables por el usuario y se
+guardan en un archivo de configuración.
+![Figura 9 CONTROL DE HERRAMIENTAS](https://github.com/oleometal/Arrow-ATS/blob/master/Documentacion/Imagenes/Figura%209%20CONTROL%20DE%20HERRAMIENTAS.png)
+###### Figura 9 CONTROL DE HERRAMIENTAS
+#### CREAR UNA HERRAMIENTA
+Presionar el botón verde (+) y se le abrirá el siguiente formulario.
+![Figura 10 NUEVA HERRAMIENTA](https://github.com/oleometal/Arrow-ATS/blob/master/Documentacion/Imagenes/Figura%20NUEVA%20HERRAMIENTA.png)
+###### Figura 10 NUEVA HERRAMIENTA
