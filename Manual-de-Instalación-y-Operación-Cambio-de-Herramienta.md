@@ -1,10 +1,7 @@
 ---
 ###### DISEÑO Y DESARROLLO DE SITIOS WEB Y APPS MOVILES Email: contacto@lynext.com Sitio web: http://lynext.com Tegucigalpa, Honduras
 
-# MANUAL DE USUARIO
-# INSTALACIÓN Y OPERACIÓN DE
-# SISTEMA DE CONTROL DE
-# HERRAMIENTA DE CNC
+# MANUAL DE USUARIO INSTALACIÓN Y OPERACIÓN DE SISTEMA DE CONTROL DE HERRAMIENTA DE CNC
 
 ###### LYNEXT S.A. DE C.V Ing. Erick Zelaya Ing. Alejandro Delcid
 ---
