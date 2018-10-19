@@ -1,4 +1,3 @@
----
 ###### DISEÑO Y DESARROLLO DE SITIOS WEB Y APPS MOVILES Email: contacto@lynext.com Sitio web: http://lynext.com Tegucigalpa, Honduras
 
 # MANUAL DE USUARIO INSTALACIÓN Y OPERACIÓN DE SISTEMA DE CONTROL DE HERRAMIENTA DE CNC
@@ -306,3 +305,59 @@ Seleccionar la herramienta que desee modificar. Puede editar todos los campos
 como ser pocket, nombre, longitud, Offset y diámetro.
 ![Figura 11 MODIFICAR HERRAMIENTA](https://github.com/oleometal/Arrow-ATS/blob/master/Documentacion/Imagenes/Figura%2011%20MODIFICAR%20HERRAMIENTA.png)
 ###### Figura 11 MODIFICAR HERRAMIENTA
+Para guardar los cambios, presione el botón azul y le aparecerá un mensaje que
+indicará que los cambios han sido realizados.
+Si le aparece un mensaje de error que dos herramientas no puede estar en el mismo
+pocket. Debe de revisar que el pocket de la herramienta que modificó este libre.
+![Figura 12 VALIDACION POCKET](https://github.com/oleometal/Arrow-ATS/blob/master/Documentacion/Imagenes/Figura%2012%20VALIDACION%20POCKET.png)
+###### Figura 12 VALIDACION POCKET
+Para facilitar esta tarea abajo de la tabla de herramientas aparecen los pockets
+disponible.
+![Figura 13 POCKETS LIBRES](https://github.com/oleometal/Arrow-ATS/blob/master/Documentacion/Imagenes/Figura%2013%20POCKETS%20LIBRES.png)
+###### Figura 13 POCKETS LIBRES
+#### BORRAR UNA HERRAMIENTA
+Sí desea eliminar una herramienta que no se está usando, solamente tiene que
+presionar el icono rojo de basura, se le pedirá una confirmación antes de eliminar la
+herramienta.
+![Figura 14 BORRAR HERRAMIENTA](https://github.com/oleometal/Arrow-ATS/blob/master/Documentacion/Imagenes/Figura%2014%20BORRAR%20HERRAMIENTA.png)
+###### Figura 14 BORRAR HERRAMIENTA
+#### FUNCIONAMIENTO ESPECIAL DEL COMPONENTE
+Cada vez que se ejecute un cambio de herramienta se podrá ver en tiempo real la
+herramienta que se encuentra en el husillo y los pockets que van quedando libres.
+Esta funcionalidad es completamente automática y no requiere de intervención del
+usuario.
+![Figura 15 HERRAMIENTA EN HUSILLO - POCKETS LIBRES](https://github.com/oleometal/Arrow-ATS/blob/master/Documentacion/Imagenes/Figura%2015%20HERRAMIENTA%20EN%20HUSILLO%20-%20POCKETS%20LIBRES.png)
+###### Figura 15 HERRAMIENTA EN HUSILLO - POCKETS LIBRES
+#### WIDGET DEL PLC
+Componente desarrollado para el manejo manual de selección del pocket,
+contracción y liberación de los pistones de la cnc y los mensajes de error que se
+puedan producir en el proceso de cambio de herramienta.
+Cada vez que se carga el entorno de trabajo dida (http://chilipeppr.com/dida) se
+actualiza el estado de los pistones (LIBERADO Y CONTRAIDO) del carrusel, brazo y
+husillo.
+En la siguiente imagen se muestran los 3 botones de control manual de los pistones.
+Como se puede apreciar no aparece ninguno de los estados (LIBERADO -
+CONTRAIDO) por lo tanto no se han cargado correctamente.
+![Figura 16 WIDGET PLC](https://github.com/oleometal/Arrow-ATS/blob/master/Documentacion/Imagenes/Figura%2016%20WIDGET%20PLC.png)
+###### Figura 16 WIDGET PLC
+Para solucionar este problema verificar que la extensión de dominio cruzado este
+activada. Cada vez que se reinicie el servidor deberá de activar esta extensión para
+evitar problemas con la comunicación con el PLC.
+![Figura 17 CORS=CROSS-ORIGIN RESOURCE SHARING](https://github.com/oleometal/Arrow-ATS/blob/master/Documentacion/Imagenes/Figura%2017%20CORS%3DCROSS-ORIGIN%20RESOURCE%20SHARING.png)
+###### Figura 17 CORS=CROSS-ORIGIN RESOURCE SHARING
+#### CONTROLES MANUALES
+![Figura 18 CONTROLES MANUALES PLC](https://github.com/oleometal/Arrow-ATS/blob/master/Documentacion/Imagenes/Figura%2018%20CONTROLES%20MANUALES%20PLC.png)
+###### Figura 18 CONTROLES MANUALES PLC
+1. Seleccionar pocket: posicionar un determinado pocket en HOME.
+2. Control manual de pistones: Liberar o contraer los pistones del carrusel,
+brazo y husillo.
+#### RESETEAR TINY G
+Cada vez que se resetea el TINY G, debe seguir los siguientes pasos para que el
+sistema funcione de nuevo:
+1. Apagar la maquina desde el botón rojo.
+2. Reiniciar el JSON SERVER: Terminar el servicio desde el administrador de
+tareas y levantarlo de nuevo desde el acceso directo que se encuentra en el
+escritorio.
+3. Reconectar JSON SERVER desde chilipeppr.
+4. Revisar de nuevo que la placa principal (TINY G) y la secundaria (ARDUINO)
+estén conectados y en los puertos correctos.
