@@ -152,3 +152,70 @@ dirección:
 “Instalar”.
 7. Una vez realizados estos pasos, ya se puede seleccionar el PLC con el que se
 desea trabajar en el menú “Herramientas” > “Placa”: ARDBOX, M-DUINO.
+___
+## REVISIONES PREVIAS
+#### JSON SERVER
+Revisar que el servicio de Json Server Serial Port está activo y corriendo en el
+servidor [192.168.0.98].
+Formas de hacerlo:
+1. Terminal del servidor: buscar terminal en el buscador de aplicaciones del
+servidor. Una vez abierta la terminal escribir el comando:
+`sudo ps aux | grep “json-server”`
+Deberá mostrarse un listado con el proceso que se está ejecutando. Si no aparece en
+el listado deberá ejecutar el json server manualmente:
+a. Ir a la carpeta donde se encuentra el archivo json server:
+`cd /home/ats/json-server-serial-port`
+b. Levantar el servidor de json server:
+`sudo ./json-server-serial-port`
+2. Desde chilipeppr: Conectarse desde el asistente de conexión con json
+server ingresando la ip del servidor 192.168.0.98. Si le muestra el listado
+de puertos abiertos en el servidor todo está bien de lo contrario ir al paso
+anterior y seguir todos los pasos para reiniciar manualmente json server.
+#### DISPOSITIVOS CONECTADOS
+El siguiente paso es verificar que los dispositivos TinyG y Arduino están conectados y
+disponibles para su utilización:
+Como hacerlo:
+Para identificar ambos dispositivos debemos conocer en qué puerto están
+conectados. TinyG está conectado en el puerto /dev/ttyUSB0 y Arduino está
+conectado en el puerto /dev/ttyACM0. Chilipeppr debería mostrar estos dos puertos
+en su listado. Puede ser que no se muestre la nomenclatura /dev/ en los puertos
+pero básicamente es lo mismo.
+#### FRECUENCIA DE LOS DISPOSITIVOS
+Previo a seleccionar los dispositivos que vamos a usar en este caso TinyG y Arduino.
+Debemos Revisar que Arduino[ttyACM0] este seteado con los valores default y 9600
+en y TinyG[ttyUSB0] este seteado con los valores tinyg y 115200.
+___
+#### SELECCIONAR DISPOSITIVOS
+Una vez completado el paso anterior podemos proceder a seleccionar los
+dispositivos. Dando click en el check a lado izquierdo del dispositivo se seleccionara y
+se posicionara en la parte de arriba del listado.
+Nota: Revisar que TinyG [ttyUSB0] este como dispositivo primario. Es decir que este
+con un color verde de fondo. Esto le dice a chilipeppr que dispositivo actuara como
+principal y cuales dispositivos actuaran como secundarios.
+#### PARSER
+Esta página tiene varias funcionalidades:
+1. Procesar el código g que exporto el diseñador y prepararlo para ser utilizado
+por chilipeppr.
+2. Almacenar los mensajes de error que se muestran en la plataforma de
+chilipeppr.
+3. Almacenar parámetros de configuración de los sensores de movimiento y
+calibración de la cnc.
+4. Validar si las herramientas están listas para ser utilizadas.
+Debemos verificar que la pagina este corriendo y funcionando.
+Como hacerlo:
+Esta página está instalada en el servidor es decir que podemos acceder a ella
+mediante su dirección IP. En cualquier computadora conectada a la red abrimos
+Firefox y escribimos en la barra superior de navegación lo siguiente:
+http://192.168.0.98:8080
+a. http: Es el protocolo de comunicación web.
+b. 192.168.0.98: Es la dirección ip del servidor
+c. 8080: puerto sobre el que está corriendo la página.
+Deberá mostrarse la página parser. En caso que no se muestre significa que
+debemos levantar la página manualmente.
+Usando la terminal escribiremos los siguientes comandos:
+1. Primero debemos acceder a la carpeta donde se encuentra la página parser:
+cd /home/ats/Arrow/Parser
+2. Levantar el servicio que muestra la página:
+`sudo npm start bin/www`
+Con esto ya tendremos corriendo la página parser. Para revisar que todo esté
+funcionando ir a “Como hacerlo” de esta sección.
