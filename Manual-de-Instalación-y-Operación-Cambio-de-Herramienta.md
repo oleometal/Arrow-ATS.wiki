@@ -254,3 +254,9 @@ operación. Si surgió algún problema en ejecución, lo verá reflejado en el
 listado de errores del WIDGET PLC.
 ![Figura 4 COMENZAR EJECUCION](https://github.com/oleometal/Arrow-ATS/blob/master/Documentacion/Imagenes/Figura%204%20COMENZAR%20EJECUCION.png)
 ###### Figura 4 COMENZAR EJECUCION
+#### G-CODE PARSER
+Componente que posee la capacidad de identificar los cambios de herramientas den
+el código G generado por el diseñador para luego agregar las cabeceras y líneas de
+pausas requeridas por la plataforma chilipeppr.
+![Figura 5 G-CODE PARSER](https://github.com/oleometal/Arrow-ATS/blob/master/Documentacion/Imagenes/Figura%205%20G-CODE%20PARSER.png)
+###### Figura 5 G-CODE PARSER
