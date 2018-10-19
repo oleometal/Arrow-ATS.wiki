@@ -248,3 +248,9 @@ encendida no es necesario volver a hacer HOME.
 
 ![Figura 3 HACER HOME EN LA MAQUINA](https://github.com/oleometal/Arrow-ATS/blob/master/Documentacion/Imagenes/123.png)
 ###### Figura 3 HACER HOME EN LA MAQUINA
+5. Correr el código G desde el Widget Gcode: Si siguió todas las instrucciones
+previas de chequeo, no debería tener problema para realizar toda la
+operación. Si surgió algún problema en ejecución, lo verá reflejado en el
+listado de errores del WIDGET PLC.
+![Figura 4 COMENZAR EJECUCION](https://github.com/oleometal/Arrow-ATS/blob/master/Documentacion/Imagenes/Figura%204%20COMENZAR%20EJECUCION.png)
+###### Figura 4 COMENZAR EJECUCION
