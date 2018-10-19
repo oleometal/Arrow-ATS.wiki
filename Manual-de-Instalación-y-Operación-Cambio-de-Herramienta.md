@@ -118,3 +118,37 @@ lista de instrucciones:
 De las instrucciones anteriores se imprime en consola los puertos que están
 utilizados del servidor. Los que nos interesa son los puertos ACM que relaciona
 con el PLC industrials shields; el puerto USB relaciona con la placa tinyG.
+___
+## ARDUINO IDE
+1. Descargar la última versión de la página oficial de arduino:
+https://www.arduino.cc/en/Main/Software
+2. Descomprimir y extraer el archivo descargado
+3. Ejecutar el script de instalación que se encuentra en la carpeta del archivo
+descomprimido. Para ello se debe acceder al archivo mediante la consola y
+ejecutar el comando `sudo ./install.sh`. Tal como se muestra en la siguiente
+imagen:
+4. En la terminal ejecutar el siguiente comando: `ls -l /dev/ttyACM*`. Esta acción
+imprime en la pantalla algo como:
+**crw-rw---- 1 root dialout 188, 0 5 apr 23.01 ttyACM0**
+El 0 al final de ACM indica el archivo al cual se relaciona el arduino con su
+respectivo puerto serial.
+5. En la terminal ejecutar el siguiente comando:
+`sudo usermod -a -G dialout <username>`
+En donde se encuentra la etiqueta <username> cambiar por el nombre de
+usuario del servidor.
+6. Para que todos los cambios se realicen correctamente, se debe reiniciar el
+servidor.
+## AÑADIR LAS BOARDS DE INDUSTRIALS SHIELDS AL IDE DE ARDUINO
+1. Abrir el Arduino IDE
+2. Pulsar en la opción “Preferencias” del menú “Archivo” para abrir la ventana de
+Preferencias.
+3. En el cuadro de texto “Gestor de URLs Adicionales de Tarjetas”, añadir la
+dirección:
+> http://apps.industrialshields.com/main/arduino/boards/package_industrialshields_index.json
+4. Cerrar la ventana de Preferencias con el botón “Ok”.
+5. En el menú “Herramientas”, abrir el submenú “Placa”, pulsar sobre la opción
+“Gestor de Tarjetas”, para abrir la ventana del Gestor de Tarjetas.
+6. Buscar la entrada “industrialshields” en las lista y pulsar sobre el botón
+“Instalar”.
+7. Una vez realizados estos pasos, ya se puede seleccionar el PLC con el que se
+desea trabajar en el menú “Herramientas” > “Placa”: ARDBOX, M-DUINO.
