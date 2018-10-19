@@ -290,12 +290,13 @@ Presionar el botón verde (+) y se le abrirá el siguiente formulario.
 ###### Figura 10 NUEVA HERRAMIENTA
 
 Complete todos los campos:
-● Número de herramienta
-● Posición en el pocket
-● Nombre de la herramienta
-● Longitud (milímetros)
-● Offset (milímetros)
-● Diámetro (milímetros)
+*  Número de herramienta
+*  Posición en el pocket
+*  Nombre de la herramienta
+*  Longitud (milímetros)
+*  Offset (milímetros)
+*  Diámetro (milímetros)
+
 Para guardar los cambios, presione el botón guardar.
 NOTA: Solamente se pueden guardar 18 herramientas. Una por cada posición en el
 carrusel.
