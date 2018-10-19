@@ -207,15 +207,44 @@ Esta página está instalada en el servidor es decir que podemos acceder a ella
 mediante su dirección IP. En cualquier computadora conectada a la red abrimos
 Firefox y escribimos en la barra superior de navegación lo siguiente:
 http://192.168.0.98:8080
+
 a. http: Es el protocolo de comunicación web.
+
 b. 192.168.0.98: Es la dirección ip del servidor
+
 c. 8080: puerto sobre el que está corriendo la página.
+
 Deberá mostrarse la página parser. En caso que no se muestre significa que
 debemos levantar la página manualmente.
 Usando la terminal escribiremos los siguientes comandos:
 1. Primero debemos acceder a la carpeta donde se encuentra la página parser:
-cd /home/ats/Arrow/Parser
+`cd /home/ats/Arrow/Parser`
 2. Levantar el servicio que muestra la página:
 `sudo npm start bin/www`
 Con esto ya tendremos corriendo la página parser. Para revisar que todo esté
 funcionando ir a “Como hacerlo” de esta sección.
+___
+#### CORS
+Revisar que está habilitada la opción para comunicarnos entre dominios cruzados:
+Chilipeppr y el servidor local [192.168.0.98].
+Como hacerlo:
+1. Revisar que el icono ubicado en la parte superior derecha del navegador está
+habilitada en color verde.
+2. También puedes verificar viendo que los botones de husillo, brazo y carrusel
+se encuentren en estado liberar o contraer. Cada vez que se recarga la
+página se consulta el estado de estos 3 sensores y se muestra en el widget
+del PLC de esta manera podemos comprobar que al comunicación se logró
+satisfactoriamente. 
+#### PASO A PASO
+1. Parsear el CODIGO G generado por el diseñador, arrastrando el archivo al GCODE
+PARSER
+2. Subir el archivo generado por el parseador al entorno de trabajo
+(http://chilipeppr.com/dida)
+3. Seleccionar la placa principal, TINY G (ttyUSB0), y la placa secundaria,
+ARDUINO (ttyACM0).
+4. Hacer HOME en toda la máquina, tiene que hacer HOME en el Arduino cada
+vez que se enciende la máquina. Una vez hecho HOME y la maquina está
+encendida no es necesario volver a hacer HOME.
+
+![Figura 3 HACER HOME EN LA MAQUINA](https://github.com/oleometal/Arrow-ATS/blob/master/Documentacion/Imagenes/123.png)
+###### Figura 3 HACER HOME EN LA MAQUINA
