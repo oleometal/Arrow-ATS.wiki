@@ -248,7 +248,7 @@ encendida no es necesario volver a hacer HOME.
 previas de chequeo, no debería tener problema para realizar toda la
 operación. Si surgió algún problema en ejecución, lo verá reflejado en el
 listado de errores del WIDGET PLC.
-![Figura 4 COMENZAR EJECUCION](https://github.com/oleometal/Arrow-ATS/blob/master/Documentacion/Imagenes/Figura%204%20COMENZAR%20EJECUCION.png)
+![Figura 4 COMENZAR EJECUCION](https://user-images.githubusercontent.com/22758826/48447947-17b02b00-e763-11e8-8802-19aef8e876e2.png)
 ###### Figura 4 COMENZAR EJECUCION
 #### G-CODE PARSER
 Componente que posee la capacidad de identificar los cambios de herramientas den
