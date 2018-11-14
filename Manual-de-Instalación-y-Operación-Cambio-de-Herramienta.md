@@ -348,6 +348,7 @@ CONTRAIDO) por lo tanto no se han cargado correctamente.
 Para solucionar este problema verificar que la extensión de dominio cruzado este
 activada. Cada vez que se reinicie el servidor deberá de activar esta extensión para
 evitar problemas con la comunicación con el PLC.
+
 ![figura 17 cors cross-origin resource sharing](https://user-images.githubusercontent.com/22758826/48499285-b8ebbf80-e7fd-11e8-8664-26b3d14f4d0b.png)
 ###### Figura 17 CORS=CROSS-ORIGIN RESOURCE SHARING
 #### CONTROLES MANUALES
