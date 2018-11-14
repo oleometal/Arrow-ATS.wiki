@@ -123,6 +123,8 @@ https://www.arduino.cc/en/Main/Software
 descomprimido. Para ello se debe acceder al archivo mediante la consola y
 ejecutar el comando `sudo ./install.sh`. Tal como se muestra en la siguiente
 imagen:
+![figura 2](https://user-images.githubusercontent.com/22758826/48498028-ef740b00-e7fa-11e8-83e5-b71277fdcfea.png)
+
 4. En la terminal ejecutar el siguiente comando: `ls -l /dev/ttyACM*`. Esta acción
 imprime en la pantalla algo como:
 **crw-rw---- 1 root dialout 188, 0 5 apr 23.01 ttyACM0**
@@ -242,7 +244,7 @@ ARDUINO (ttyACM0).
 vez que se enciende la máquina. Una vez hecho HOME y la maquina está
 encendida no es necesario volver a hacer HOME.
 
-![Figura 3 HACER HOME EN LA MAQUINA](https://github.com/oleometal/Arrow-ATS/blob/master/Documentacion/Imagenes/123.png)
+![figura 3](https://user-images.githubusercontent.com/22758826/48498542-1b43c080-e7fc-11e8-9bc8-09d0201a4ef1.png)
 ###### Figura 3 HACER HOME EN LA MAQUINA
 5. Correr el código G desde el Widget Gcode: Si siguió todas las instrucciones
 previas de chequeo, no debería tener problema para realizar toda la
@@ -254,7 +256,7 @@ listado de errores del WIDGET PLC.
 Componente que posee la capacidad de identificar los cambios de herramientas den
 el código G generado por el diseñador para luego agregar las cabeceras y líneas de
 pausas requeridas por la plataforma chilipeppr.
-![Figura 5 G-CODE PARSER](https://github.com/oleometal/Arrow-ATS/blob/master/Documentacion/Imagenes/Figura%205%20G-CODE%20PARSER.png)
+![figura 5 g-code parser](https://user-images.githubusercontent.com/22758826/48498626-4201f700-e7fc-11e8-9756-e0c0dbb1eab5.png)
 ###### Figura 5 G-CODE PARSER
 #### COMO USAR:
 ● Arrastrar el archivo o dar click en el área negra para buscar el archivo
@@ -264,13 +266,13 @@ guarda en descargas. Dicho archivo estará listo para ser usado en la
 plataforma chilipeppr.
 ● Si el código g no es válido aparecerán los errores de compilación.COMO SOLUCIONAR ERRORES:
 1. HERRAMIENTA NO LISTA
-![Figura 6 HERRAMIENTA NO LISTA](https://github.com/oleometal/Arrow-ATS/blob/master/Documentacion/Imagenes/Figura%206%20HERRAMIENTA%20NO%20LISTA.png)
+![figura 6 herramienta no lista](https://user-images.githubusercontent.com/22758826/48498877-c94f6a80-e7fc-11e8-946f-71f507232eb2.png)
 ###### Figura 6 HERRAMIENTA NO LISTA
 Este mensaje indica que la herramienta no está lista o en mal estado. Para
 solucionar este problema vamos a la tabla de offset y verifique el estado de la
 herramienta y cambie el estado a “Herramienta lista”.
 2. HERRAMIENTA NO EXISTE
-![Figura 7 HERRAMIENTA NO EXISTE](https://github.com/oleometal/Arrow-ATS/blob/master/Documentacion/Imagenes/Figura%207%20HERRAMIENTA%20NO%20EXISTE.png)
+![figura 7 herramienta no existe](https://user-images.githubusercontent.com/22758826/48498930-e08e5800-e7fc-11e8-93d8-1b4c99e7be8a.png)
 ###### Figura 7 HERRAMIENTA NO EXISTE
 
 Este mensaje indica que la herramienta que va a utilizar en el código g no
@@ -282,11 +284,11 @@ ___
 Permite el control de los pockets y detalles de las herramientas como ser nombre,
 longitud, offset y diámetro. Todos estos datos son actualizables por el usuario y se
 guardan en un archivo de configuración.
-![Figura 9 CONTROL DE HERRAMIENTAS](https://github.com/oleometal/Arrow-ATS/blob/master/Documentacion/Imagenes/Figura%209%20CONTROL%20DE%20HERRAMIENTAS.png)
+![figura 9 control de herramientas](https://user-images.githubusercontent.com/22758826/48498962-f7cd4580-e7fc-11e8-82e5-aab7537126c4.png)
 ###### Figura 9 CONTROL DE HERRAMIENTAS
 #### CREAR UNA HERRAMIENTA
 Presionar el botón verde (+) y se le abrirá el siguiente formulario.
-![Figura 10 NUEVA HERRAMIENTA](https://github.com/oleometal/Arrow-ATS/blob/master/Documentacion/Imagenes/Figura%20NUEVA%20HERRAMIENTA.png)
+![figura nueva herramienta](https://user-images.githubusercontent.com/22758826/48499000-12072380-e7fd-11e8-9338-272ef6759beb.png)
 ###### Figura 10 NUEVA HERRAMIENTA
 
 Complete todos los campos:
@@ -304,30 +306,31 @@ ___
 #### MODIFICAR UNA HERRAMIENTA
 Seleccionar la herramienta que desee modificar. Puede editar todos los campos
 como ser pocket, nombre, longitud, Offset y diámetro.
-![Figura 11 MODIFICAR HERRAMIENTA](https://github.com/oleometal/Arrow-ATS/blob/master/Documentacion/Imagenes/Figura%2011%20MODIFICAR%20HERRAMIENTA.png)
+![figura 11 modificar herramienta](https://user-images.githubusercontent.com/22758826/48499039-2519f380-e7fd-11e8-9682-b4852e4121f1.png)
 ###### Figura 11 MODIFICAR HERRAMIENTA
 Para guardar los cambios, presione el botón azul y le aparecerá un mensaje que
 indicará que los cambios han sido realizados.
 Si le aparece un mensaje de error que dos herramientas no puede estar en el mismo
 pocket. Debe de revisar que el pocket de la herramienta que modificó este libre.
-![Figura 12 VALIDACION POCKET](https://github.com/oleometal/Arrow-ATS/blob/master/Documentacion/Imagenes/Figura%2012%20VALIDACION%20POCKET.png)
+![figura 12 validacion pocket](https://user-images.githubusercontent.com/22758826/48499141-614d5400-e7fd-11e8-8f37-c6a5be87af3f.png)
 ###### Figura 12 VALIDACION POCKET
 Para facilitar esta tarea abajo de la tabla de herramientas aparecen los pockets
 disponible.
-![Figura 13 POCKETS LIBRES](https://github.com/oleometal/Arrow-ATS/blob/master/Documentacion/Imagenes/Figura%2013%20POCKETS%20LIBRES.png)
+![figura 13 pockets libres](https://user-images.githubusercontent.com/22758826/48499169-6f9b7000-e7fd-11e8-902d-923cf1eed073.png)
 ###### Figura 13 POCKETS LIBRES
 #### BORRAR UNA HERRAMIENTA
 Sí desea eliminar una herramienta que no se está usando, solamente tiene que
 presionar el icono rojo de basura, se le pedirá una confirmación antes de eliminar la
 herramienta.
-![Figura 14 BORRAR HERRAMIENTA](https://github.com/oleometal/Arrow-ATS/blob/master/Documentacion/Imagenes/Figura%2014%20BORRAR%20HERRAMIENTA.png)
+![figura 14 borrar herramienta](https://user-images.githubusercontent.com/22758826/48499207-8215a980-e7fd-11e8-9803-bdb4d879670b.png)
 ###### Figura 14 BORRAR HERRAMIENTA
 #### FUNCIONAMIENTO ESPECIAL DEL COMPONENTE
 Cada vez que se ejecute un cambio de herramienta se podrá ver en tiempo real la
 herramienta que se encuentra en el husillo y los pockets que van quedando libres.
 Esta funcionalidad es completamente automática y no requiere de intervención del
 usuario.
-![Figura 15 HERRAMIENTA EN HUSILLO - POCKETS LIBRES](https://github.com/oleometal/Arrow-ATS/blob/master/Documentacion/Imagenes/Figura%2015%20HERRAMIENTA%20EN%20HUSILLO%20-%20POCKETS%20LIBRES.png)
+![figura 15 herramienta en husillo - pockets libres](https://user-images.githubusercontent.com/22758826/48499229-96f23d00-e7fd-11e8-8466-839b76f3484f.png)
+
 ###### Figura 15 HERRAMIENTA EN HUSILLO - POCKETS LIBRES
 #### WIDGET DEL PLC
 Componente desarrollado para el manejo manual de selección del pocket,
@@ -340,15 +343,15 @@ En la siguiente imagen se muestran los 3 botones de control manual de los piston
 Como se puede apreciar no aparece ninguno de los estados (LIBERADO -
 CONTRAIDO) por lo tanto no se han cargado correctamente.
 
-![Figura 16 WIDGET PLC](https://github.com/oleometal/Arrow-ATS/blob/master/Documentacion/Imagenes/Figura%2016%20WIDGET%20PLC.png)
+![figura 16 widget plc](https://user-images.githubusercontent.com/22758826/48499266-a83b4980-e7fd-11e8-8e1c-2da2295aae8b.png)
 ###### Figura 16 WIDGET PLC
 Para solucionar este problema verificar que la extensión de dominio cruzado este
 activada. Cada vez que se reinicie el servidor deberá de activar esta extensión para
 evitar problemas con la comunicación con el PLC.
-![Figura 17 CORS=CROSS-ORIGIN RESOURCE SHARING](https://github.com/oleometal/Arrow-ATS/blob/master/Documentacion/Imagenes/Figura%2017%20CORS%3DCROSS-ORIGIN%20RESOURCE%20SHARING.png)
+![figura 17 cors cross-origin resource sharing](https://user-images.githubusercontent.com/22758826/48499285-b8ebbf80-e7fd-11e8-8664-26b3d14f4d0b.png)
 ###### Figura 17 CORS=CROSS-ORIGIN RESOURCE SHARING
 #### CONTROLES MANUALES
-![Figura 18 CONTROLES MANUALES PLC](https://github.com/oleometal/Arrow-ATS/blob/master/Documentacion/Imagenes/Figura%2018%20CONTROLES%20MANUALES%20PLC.png)
+![figura 18 controles manuales plc](https://user-images.githubusercontent.com/22758826/48499310-c86b0880-e7fd-11e8-9838-c53ae7920db7.png)
 ###### Figura 18 CONTROLES MANUALES PLC
 1. Seleccionar pocket: posicionar un determinado pocket en HOME.
 2. Control manual de pistones: Liberar o contraer los pistones del carrusel,
