@@ -82,9 +82,9 @@ automáticamente en el reinicio (solo cuando se requiera configurar un servidor
 nuevo, por defecto ya está instalado): `~$ npm install pm2 -g`
 En la carpeta del proyecto de página-parser ejecutar el comando:
 ```
-~$ sudo pm2 start bin/www
-~$ sudo pm2 startup
-~$ sudo pm2 save
+ats@arrow:~/Arrow-ATS$ sudo pm2 start www
+ats@arrow:~/Arrow-ATS$ sudo pm2 startup
+ats@arrow:~/Arrow-ATS$ sudo pm2 save
 ```
 Configurar puertos para el sistema operativo Linux en caso de cambiar de
 servidor:
