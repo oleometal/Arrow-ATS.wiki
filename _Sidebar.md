@@ -1,2 +1,1 @@
-pag 1
-pag2
+[Manual de Cambio de Herramienta](https://github.com/oleometal/Arrow-ATS/wiki/Manual-de-Instalaci%C3%B3n-y-Operaci%C3%B3n-Cambio-de-Herramienta)
