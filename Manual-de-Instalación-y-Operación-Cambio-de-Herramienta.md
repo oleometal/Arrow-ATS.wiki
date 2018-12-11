@@ -285,6 +285,7 @@ ___
 Permite el control de los pockets y detalles de las herramientas como ser nombre,
 longitud, offset y diámetro. Todos estos datos son actualizables por el usuario y se
 guardan en un archivo de configuración.
+* **cuando se realice un cambio en la pagina, se debe recargar con el boton de enter del teclado.**
 ![figura 9 control de herramientas](https://user-images.githubusercontent.com/22758826/48498962-f7cd4580-e7fc-11e8-82e5-aab7537126c4.png)
 ###### Figura 9 CONTROL DE HERRAMIENTAS
 #### CREAR UNA HERRAMIENTA
