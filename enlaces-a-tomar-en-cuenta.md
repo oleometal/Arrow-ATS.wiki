@@ -1,0 +1,1 @@
+[amplificador](https://oceancontrols.com.au/KTD-284.html)
