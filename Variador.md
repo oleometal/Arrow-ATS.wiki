@@ -72,7 +72,8 @@ B3-03|SpdSrch Dec Time|2|sec
 
 ## Parámetros Actuales en el Variador
 Solo aparecen los que se han cambiado, los demas son parametros por defecto del **fabricante del variador.**
-inicializacion se hace con 2 wires B1-02
+
+La inicializacion se hace con 2 wires B1-02
 
 
 B1-01 | 1
