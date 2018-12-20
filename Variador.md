@@ -1,4 +1,6 @@
-## Parametros originales del archivo C1P15_02.prm.txt
+## Modelo 616G5
+## Parámetros originales del archivo C1P15_02.prm.txt 
+estos parámetros son los que traía la cnc por defecto, instalados por el fabricante. 
 
 Parámetro|Descripción | valor |Unidad de Medida 
 -- | -- | -- | --
@@ -63,9 +65,13 @@ B2-06|DCIntgl Time|100|msec
 B2-07|DCInj Limit|15|%
 B2-08|Field Comp@start|0|%
 B3-01|SpdSrch at Start|0|
+B3-02|SpdSrch Current|150|%
+B3-03|SpdSrch Dec Time|2|sec
 
 
-## Parametros Actuales en el Variador
+
+## Parámetros Actuales en el Variador
+Solo aparecen los que se han cambiado.
 inicializacion se hace con 2 wires B1-02
 
 
