@@ -115,9 +115,7 @@ cos φ = | 0.82 |   |   |  
 η = | 0.85 |   |   |  
 poli = | 4 |   |   |  
 
-## Terminales del Variador
-
-# [Varispeed 616G5](https://github.com/oleometal/Arrow-ATS/blob/master/Documentacion/Manuales/Yaskawa/Varispeed/616G5.pdf)        
+## Terminales del [Variador 616G5](https://github.com/oleometal/Arrow-ATS/blob/master/Documentacion/Manuales/Yaskawa/Varispeed/616G5.pdf)        
 <table>
   <tr>
     <th>Tipo</th>
