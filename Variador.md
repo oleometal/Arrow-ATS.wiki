@@ -103,8 +103,8 @@ H3-02 | 180
  
 
 
-
-caracteristicas del motor |   |   |   |  
+## Caracteristicas del Motor 
+Asynchronous Triphase Motor|   |   |   |  
 -- | -- | -- | -- | --
 V = | 220 | 380 | 380 | 380
 Hz = | 233 | 400 | 500 | 800
