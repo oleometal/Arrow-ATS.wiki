@@ -1,3 +1,30 @@
+## Parametros originales del archivo C1P15_02.prm.txt
+
+Parámetro|Descripción | valor |valor
+-- | -- | -- | --
+1|||
+"AS2U1"|||
+359|||
+6112,6112|||
+110|||
+A1-00|Select Language|","|",4
+A1-01|Access Level|","|",4
+A1-02|Control Method|","|",0
+A1-03|Init Parameters|","|",0
+A1-04|Enter Password|","|",0
+A1-05|Select Password|","|",0
+A2-01|User Parameter 1|","|",0
+A2-02|User Parameter 2|","|",0
+A2-03|User Parameter 3|","|",0
+A2-04|User Parameter 4|","|",0
+A2-05|User Parameter 5|","|",0
+A2-06|User Parameter 6|","|",0
+A2-07|User Parameter 7|","|",0
+A2-08|User Parameter 8|","|",0
+A2-09|User Parameter 9|","|",0
+
+
+ 
 inicializacion se hace con 2 wires B1-02
 
 
