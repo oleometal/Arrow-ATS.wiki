@@ -75,31 +75,31 @@ Solo aparecen los que se han cambiado, los demas son parametros por defecto del 
 
 La inicializacion se hace con 2 wires B1-02
 
-
-B1-01 | 1
-:--: | :--:
-B1-02 | 1
-C1-01 | 2 sec
-C1-02 | 3 sec
-C1-09 | 3 sec
-C1-11 | 0.0 Hz
-E1-01 | 380 VAC
-E1-03 | VF
-E1-04 | 666.7 Hz
-E1-05 | 380 VAC
-E1-06 | 295.0 Hz
-E1-07 | 233.3 Hz
-E1-08 | 300 VAC
-E1-09 | 1.5 Hz
-E1-10 | 10 VAC
-E1-11 | 0.0 Hz
-E1-12 | 0.0 VAC
-E1-13 | 0.0 VAC
-E2-01 | 37.5 A
-E2-03 | 0.6 A
-E2-05 | 0.29 Ω
-H3-01 | 0
-H3-02 | 220
+Parámetro|Descripción | valor |Unidad de Medida
+-- | -- | -- | --
+B1-01 |Reference Source| 1|
+B1-02 |          | 1|
+C1-01 | |2| sec
+C1-02 | |3| sec
+C1-09 | |3| sec
+C1-11 | |0.0| Hz
+E1-01 | |380| VAC
+E1-03 | |VF|
+E1-04 | |666.7| Hz
+E1-05 | |380| VAC
+E1-06 | |295.0| Hz
+E1-07 | |233.3| Hz
+E1-08 | |300| VAC
+E1-09 | |1.5| Hz
+E1-10 | |10| VAC
+E1-11 | |0.0| Hz
+E1-12 | |0.0| VAC
+E1-13 | |0.0| VAC
+E2-01 | |37.5| A
+E2-03 | |0.6| A
+E2-05 | |0.29| Ω
+H3-01 | |0|
+H3-02 | |220|%
  
 
 
