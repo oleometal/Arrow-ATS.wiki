@@ -293,6 +293,43 @@ H5-03|Serial Com Sel||1||
 H5-04|Serial Fault Sel||0||
 H5-05|Serial Flt Dfct||0||
 L1-01|MOL Fault Select||1||
+L1-02|MOL Time Const||1||min
+L2-01|PwrL Selection||0||
+L2-02|PwrL Ridethru t||2||sec
+L2-03|PwrL Baseblock t||0.7||sec
+L2-04|PwrL V/V Ramp t||0.3||sec
+L2-05|PUV Det Level||420||V
+L2-06|KEB Decel Rate||0||%
+L3-01|StallP Accel Sel||0||
+L3-02|StallP Accel Lvl||170||%
+L3-03|StallP CHP Lvl||50||%
+L3-04|StallP Decel Sel||0||
+L3-05|StallP Run Sel||1||
+L3-06|StallP Run Level||160||%
+L3-07|StallP Gain||1||
+L3-08|StallP lntg Time||100||msec
+L4-01|Spd Agree Level||0||Hz
+L4-02|Spd Agree Width|2||Hz
+L4-03|Spd Agree Lvl+||0||Hz
+L4-04|Spd Agree Wdth +||2||Hz
+L4-05|Ref Loss Sel||0||
+L5-01|Num of Restarts|0||times
+L5-02|Restart Sel||0||
+L5-03|Max Restart Time||10||sec
+L6-01|Torq Det1 Sel||2||
+L6-02|Torq Det1 Lvl||160||%
+L6-03|Torq Det1 Time||0.1||sec
+L6-04|Torq Det2 Sel||4||
+L6-05|Torq Det2 Lvl||195||%
+L6-06|Torq Det2 Time||1||sec
+L7-01|Torq Limit Fwd||200||%
+L7-02|Torq Limit Rev||200||%
+L7-03|Torq Lmt Fwd Rgn||200||%
+L7-04|Torq Lmt Rev Rgn||200||%
+L7-05|Torq Limit Gain||2||
+L7-06|Torq Limit Time||200||msec
+L8-01|DB Resistor Prot||0||
+L8-02|OH Pre-Alarm Lvl||95||deg
 
 La inicializacion se hace con 2 wires B1-02
 
