@@ -235,6 +235,27 @@ F1-08|PG Overspd Level||115||%
 F1-09|PG Overspd Time||10||
 F1-10|PG Deviate Level||10||%
 F1-11|PG Deviate Time||0.5||sec
+F1-12|PG# Gear Teeth 1||0||
+F1-13|PG# Gear Teeth 2||0||
+F1-14|PGO Detect Time||2||sec
+F1-15|Spd Detection Filter Select||0||
+F2-01|AI-14 Input Sel||0||
+F3-01|DI Input||0||
+F4-01|AO Ch1 Select||2||
+F4-02|AO Ch1 Gain||1||
+F4-03|AO Ch2 Select||3||
+F4-04|AO Ch2 Gain||0.5||
+F4-05|AO Ch1 Bias||0||%
+F4-06|AO Ch2 Bias||0||%
+F5-01|DO-02 Ch1 Select||0||h
+F5-02|DO-02 Ch2 Select||1||h
+F6-01|DO-08 Selection||0||
+F7-01|PO-36F Selection||1||
+F8-01|E-15 Det Sel||1||
+F9-01|EF0 Selection||0||
+F9-02|EF0 Detection||0||
+F9-03|EF0 Fault Action||1||
+F9-04|Trace Sample Time||0||
 
 H3-01| |||0|
 H3-02| |||220|%
