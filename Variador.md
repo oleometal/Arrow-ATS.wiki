@@ -67,7 +67,32 @@ B2-08|Field Comp@start|0|%
 B3-01|SpdSrch at Start|0|
 B3-02|SpdSrch Current|150|%
 B3-03|SpdSrch Dec Time|2|sec
-
+B3-04|SpdSrch V/F|100|%
+B4-01|Delay-ON Timer|0|sec
+B4-02|Delay-OFF Timer|0|sec
+B5-01|PID Mode|0|
+B5-02|PID Gain|1|
+B5-03|PID I Time|1|sec
+B5-04|PID I Limit|100|%
+B5-05|PID D Time|0|sec
+B5-06|PID Limit|100|%
+B5-07|PID Offset|0|%
+B5-08|PID Delay Time|0|sec
+B5-09|Output Level Sel|0|
+B5-10|Output Gain|1|
+B5-11|Output Rev Sel|0|
+B5-12|Fb los Det Sel|0|
+B5-13|Fb los Det Lvl|0|%
+B5-14|Fb los Det Time|1|sec
+B6-01|Dwell Ref @ Start|0|Hz
+B6-02|Dwell Time @ Start|0|sec
+B6-03|Dwell Ref @ Stop|0|Hz
+B6-04|Dwell Time @ Stop|0|sec
+B7-01|Droop gain|0|%
+B7-02|Droop Delay Time|.05|sec
+B8-01|Energy Save Gain|80|%
+B8-02|Energy Save Freq|0|Hz
+B8-03|Energy Save Sel|0|
 
 
 ## Parámetros Actuales en el Variador
