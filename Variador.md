@@ -2,12 +2,12 @@
 
 Parámetro|Descripción | Valor por Defecto del Fabricante del Variador |Configuración del Fabricante de la CNC|Configuración Retrofit|Unidad de Medida 
 -- | -- | -- | -- | -- | --
-A1-00|Select Language||4||
-A1-01|Access Level||4||
-A1-02|Control Method||0||
-A1-03|Init Parameters||0||
-A1-04|Enter Password||0||
-A1-05|Select Password||0||
+A1-00|Select Language|1|4||
+A1-01|Access Level|2|4||
+A1-02|Control Method|2|0||
+A1-03|Init Parameters|0|0||
+A1-04|Enter Password|0|0||
+A1-05|Select Password|0|0||
 A2-01|User Parameter 1||0||h
 A2-02|User Parameter 2||0||h
 A2-03|User Parameter 3||0||h
@@ -40,95 +40,95 @@ A2-29|User Parameter 29||0||h
 A2-30|User Parameter 30||0||h
 A2-31|User Parameter 31||0||h
 A2-32|User Parameter 32||0||h
-B1-01|Reference Source||2|1|
-B1-02|Run Source||2|1|
-B1-03|Stopping Method||0||
-B1-04|Reverse Oper||0||
-B1-05|Zero-Speed Oper||0||
-B1-06|Cntl Input Scan||0||
-B1-07|Cycle Extrn RUN||0||
-B1-08|RUN CMD at PRG||0|| 
+B1-01|Reference Source|1|2|1|
+B1-02|Run Source|1|2|1|
+B1-03|Stopping Method|0|0||
+B1-04|Reverse Oper|0|0||
+B1-05|Zero-Speed Oper|0|0||
+B1-06|Cntl Input Scan|1|0||
+B1-07|Cycle Extrn RUN|0|0||
+B1-08|RUN CMD at PRG|0|0|| 
 B1-09|L/R Select@Drive||0||
-B2-01|DCInj Start Freq||.5||Hz
-B2-02|DCInj Current||50||%
-B2-03|DCInj Time @Start||0||sec
-B2-04|DCInj Time @Stop||.5||sec
+B2-01|DCInj Start Freq|0.5|0.5||Hz
+B2-02|DCInj Current|50|50||%
+B2-03|DCInj Time @Start|0|0||sec
+B2-04|DCInj Time @Stop|0.5|0.5||sec
 B2-05|DCInj P Gain||.05||
 B2-06|DCIntgl Time||100||msec
 B2-07|DCInj Limit||15||%
-B2-08|Field Comp@start||0||%
-B3-01|SpdSrch at Start||0||
-B3-02|SpdSrch Current||150||%
-B3-03|SpdSrch Dec Time||2||sec
+B2-08|Field Comp@start|0|0||%
+B3-01|SpdSrch at Start|0|0||
+B3-02|SpdSrch Current|100|150||%
+B3-03|SpdSrch Dec Time|2|2||sec
 B3-04|SpdSrch V/F||100||%
-B4-01|Delay-ON Timer||0||sec
-B4-02|Delay-OFF Timer||0||sec
-B5-01|PID Mode||0||
-B5-02|PID Gain||1||
-B5-03|PID I Time||1||sec
-B5-04|PID I Limit||100||%
-B5-05|PID D Time||0||sec
-B5-06|PID Limit||100||%
-B5-07|PID Offset||0||%
-B5-08|PID Delay Time||0||sec
-B5-09|Output Level Sel||0||
-B5-10|Output Gain||1||
-B5-11|Output Rev Sel||0||
-B5-12|Fb los Det Sel||0||
-B5-13|Fb los Det Lvl||0||%
-B5-14|Fb los Det Time||1||sec
-B6-01|Dwell Ref @ Start||0||Hz
-B6-02|Dwell Time @ Start||0||sec
-B6-03|Dwell Ref @ Stop||0||Hz
-B6-04|Dwell Time @ Stop||0||sec
-B7-01|Droop gain||0||%
-B7-02|Droop Delay Time||.05||sec
-B8-01|Energy Save Gain||80||%
-B8-02|Energy Save Freq||0||Hz
+B4-01|Delay-ON Timer|0|0||sec
+B4-02|Delay-OFF Timer|0|0||sec
+B5-01|PID Mode|0|0||
+B5-02|PID Gain|1|1||
+B5-03|PID I Time|1|1||sec
+B5-04|PID I Limit|100|100||%
+B5-05|PID D Time|0|0||sec
+B5-06|PID Limit|100|100||%
+B5-07|PID Offset|0|0||%
+B5-08|PID Delay Time|0|0||sec
+B5-09|Output Level Sel|0|0||
+B5-10|Output Gain|1|1||
+B5-11|Output Rev Sel|0|0||
+B5-12|Fb los Det Sel|0|0||
+B5-13|Fb los Det Lvl|0|0||%
+B5-14|Fb los Det Time|1|1||sec
+B6-01|Dwell Ref @ Start|0|0||Hz
+B6-02|Dwell Time @ Start|0|0||sec
+B6-03|Dwell Ref @ Stop|0|0||Hz
+B6-04|Dwell Time @ Stop|0|0||sec
+B7-01|Droop gain|0|0||%
+B7-02|Droop Delay Time|0.05|0.05||sec
+B8-01|Energy Save Gain|80|80||%
+B8-02|Energy Save Freq|0|0||Hz
 B8-03|Energy Save Sel||0| |
 B8-04|Energy Save Gain||0||
 B8-05|Energy Save F,T||0||sec
-B9-01|Zero Servo Gain||5||
-B9-02|Zero Servo Count||10||
-C1-01|Accel Time 1||4|2|sec
-C1-02|Decel Time 1||4|3|sec
-C1-03|Accel Time 2||10||sec
-C1-04|Decel Time 2||10||sec
-C1-05|Accel Time 3||10||sec
-C1-06|Decel Time 3||10||sec
-C1-07|Accel Time 4||10||sec
-C1-08|Decel Time 4||10||sec
-C1-09|Fast Stop Time||5|3|sec
-C1-10|Acc/Dec Units||1||
-C1-11|Acc/Dec SW Freq||0|0.0|Hz
-C2-01|SCrv Acc@ Start||2.5||sec
-C2-02|SCrv Acc@ End||0.2||sec
-C2-03|SCrv Dec@ Start||0||sec
-C2-04|SCrv Dec@ End||0||sec
-C3-01|Slip Comp Gain||0||sec
-C3-02|Slip Comp Time||2000||msec
-C3-03|Slip Comp Limit||200||%
-C3-04|Slip Comp Regen||0||
-C3-05|Flux Detect||0||
-C3-06|Output V limit||0||
-C4-01|Torq Comp Gain||0||
-C4-02|Torq Comp Time||200||msec
-C4-03|F TorqCmp@start||0||%
-C4-04|R TorqCmp@start||0||%
-C4-05|TorqCmp Delay T||10||msec
-C5-01|ASR P Gain 1||0||
-C5-01|ASR I Time 1||1||sec
-C5-03|ASR P Gain 2||0.2||
-C5-04|ASR I Time 2||1||sec
-C5-05|ASR Limit||5||%
-C5-06|ASR Delay Time||0||sec
-C5-07|ASR Gain SW Freq||0||Hz
-C5-08|ASR I Limit||400||%
-C6-01|Carrier Freq Max||10||KHz
-C6-02|Carrier Freq Min||10||KHz
-C6-03|Carrier Freq Gain||0||
-C7-01|Hunt Prev Select||0||
-C7-02|Hunt Prev Gain||1||
+B9-01|Zero Servo Gain|5|5||
+B9-02|Zero Servo Count|10|10||
+C1-01|Accel Time 1|10|4|2|sec
+C1-02|Decel Time 1|10|4|3|sec
+C1-03|Accel Time 2|10|10||sec
+C1-04|Decel Time 2|10|10||sec
+C1-05|Accel Time 3|10|10||sec
+C1-06|Decel Time 3|10|10||sec
+C1-07|Accel Time 4|10|10||sec
+C1-08|Decel Time 4|10|10||sec
+C1-09|Fast Stop Time|10|5|3|sec
+C1-10|Acc/Dec Units|1|1||
+C1-11|Acc/Dec SW Freq|0|0|0|Hz
+C2-01|SCrv Acc@ Start|0.20|2.5||sec
+C2-02|SCrv Acc@ End|0.20|0.2||sec
+C2-03|SCrv Dec@ Start|0.20|0||sec
+C2-04|SCrv Dec@ End|0|0||sec
+C3-01|Slip Comp Gain|1|0||sec
+C3-02|Slip Comp Time|200|2000||msec
+C3-03|Slip Comp Limit|200|200||%
+C3-04|Slip Comp Regen|0|0||
+C3-05|Flux Detect|0|0||
+C3-06|Output V limit|0|0||
+C4-01|Torq Comp Gain|1|0||
+C4-02|Torq Comp Time|20|200||msec
+C4-03|F TorqCmp@start|0|0||%
+C4-04|R TorqCmp@start|0|0||%
+C4-05|TorqCmp Delay T|10|10||msec
+C5-01|ASR P Gain 1|20|0||
+C5-01|ASR I Time 1|0.5|1||sec
+C5-03|ASR P Gain 2|20|0.2||
+C5-04|ASR I Time 2|0.5|1||sec
+C5-05|ASR Limit|0|5||%
+C5-06|ASR Delay Time|0.004|0||sec
+C5-07|ASR Gain SW Freq|0|0||Hz
+C5-08|ASR I Limit|400|400||%
+C6-01|Carrier Freq Max|15|10||KHz
+C6-02|Carrier Freq Min|15|10||KHz
+C6-03|Carrier Freq Gain|0|0||
+C7-01|Hunt Prev Select|1|0||
+C7-02|Hunt Prev Gain|1|1||
 C7-03|Hunt Prev Time||10||msec
 C7-04|Hunt Prev Limit||5||%
 C8-01|ACR Feedbk Gain||1||
@@ -138,8 +138,8 @@ C8-04|ACR q Limit||5||%
 C8-05|ACR d Gain||0.5||
 C8-06|ACR D I Time||0||msec
 C8-07|ACR d Limit||5||%
-C8-08|AFR gain||1||
-C8-09|AFR Time||50||msec
+C8-08|AFR gain|1|1||
+C8-09|AFR Time|50|50||msec
 C8-10|AFR Limit||5||Hz
 C8-11|V Drop Comp Dly||1||sec
 C8-12|AVR Time||1000||msec
@@ -160,62 +160,62 @@ C8-26|Observer Gain||1.2||
 C8-27|Inv Rate Current||27||A
 C8-28|DCCT Gain||0.918||
 C8-29|Phase SW Level||1.5||
-C8-30|Carrier in tune||2||
+C8-30|Carrier in tune|2|2||
 C8-31|Tuning Mode Sel||0||
-D1-01|Reference 1||0||Hz
-D1-02|Reference 2||0||Hz
-D1-03|Reference 3||0||Hz
-D1-04|Reference 4||0||Hz
-D1-05|Reference 5||0||Hz
-D1-06|Reference 6||0||Hz
-D1-07|Reference 7||0||Hz
-D1-08|Reference 8||0||Hz
-D1-09|Jog Reference||6||Hz
-D2-01|Ref Upper Limit||100||%
-D2-02|Ref Lower Limit||0||%
-D3-01|Jump freq 1||0||Hz
-D3-02|Jump freq 2||0||Hz
-D3-03|Jump freq 3||0||Hz
-D3-04|Jump Bandwidth||1||Hz
-D4-01|MOP Ref Memory||0||
-D4-02|Trim Control LvI||25||%
-D5-01|Torq Control Sel||0||
-D5-02|Torq Ref Filter||0||msec
-D5-03|Speed Limit Sel||1||
-D5-04|Speed Lmt Value||0||%
-D5-05|Speed Lmt Bias||10||%
-D5-06|Ref Hold Time||0||msec
-E1-01|Input Voltage||400|380|VAC
-E1-02|Motor Selection||1||
-E1-03|V/f Selection||15|VF|h
-E1-04|Max Frequency||800|666.7|Hz
-E1-05|Max Voltage||380|380|VAC
-E1-06|Base Frequency||400|295.0|Hz
-E1-07|Mid Frequency A||0|233.3|Hz
-E1-08|Mid Voltage A||0|300|VAC
-E1-09|Min Frequency||0|1.5|Hz
-E1-10|Min Voltage||15|10| VAC
-E1-11|Mid Frequency B||0|0.0| Hz
-E1-12|Mid Voltage B||0|0.0| VAC
-E1-13|Base Voltage||0|0.0| VAC
+D1-01|Reference 1|0|0||Hz
+D1-02|Reference 2|0|0||Hz
+D1-03|Reference 3|0|0||Hz
+D1-04|Reference 4|0|0||Hz
+D1-05|Reference 5|0|0||Hz
+D1-06|Reference 6|0|0||Hz
+D1-07|Reference 7|0|0||Hz
+D1-08|Reference 8|0|0||Hz
+D1-09|Jog Reference|6|6||Hz
+D2-01|Ref Upper Limit|100|100||%
+D2-02|Ref Lower Limit|0|0||%
+D3-01|Jump freq 1|0|0||Hz
+D3-02|Jump freq 2|0|0||Hz
+D3-03|Jump freq 3|0|0||Hz
+D3-04|Jump Bandwidth|1|1||Hz
+D4-01|MOP Ref Memory|0|0||
+D4-02|Trim Control LvI|25|25||%
+D5-01|Torq Control Sel|0|0||
+D5-02|Torq Ref Filter|0|0||msec
+D5-03|Speed Limit Sel|1|1||
+D5-04|Speed Lmt Value|0|0||%
+D5-05|Speed Lmt Bias|10|10||%
+D5-06|Ref Hold Time|0|0||msec
+E1-01|Input Voltage|200|400|380|VAC
+E1-02|Motor Selection|0|1||
+E1-03|V/f Selection|F|15|VF|h
+E1-04|Max Frequency|60|800|666.7|Hz
+E1-05|Max Voltage|200|380|380|VAC
+E1-06|Base Frequency|60|400|295.0|Hz
+E1-07|Mid Frequency A|3|0|233.3|Hz
+E1-08|Mid Voltage A|11|0|300|VAC
+E1-09|Min Frequency|0.5|0|1.5|Hz
+E1-10|Min Voltage|2|15|10| VAC
+E1-11|Mid Frequency B|0|0|0.0| Hz
+E1-12|Mid Voltage B|0|0|0.0| VAC
+E1-13|Base Voltage|0|0|0.0| VAC
 E1-14|Max Frequency Select||0||
 E2-00|Motor Selection||0||-
-E2-01|Motor Rated FLA||27.5|37.5| A
-E2-02|Motor Rated Slip||1.7||Hz
-E2-03|No-Load Current||0|0.6| A
-E2-04|Number of Poles||4||pole
-E2-05|Term Resistance||0.922|0.29| Ω
-E2-06|Leak Inductance||18.2||%
-E2-07|Saturation Comp 1||0.5||
-E2-08|Saturation Comp 2||0.75||
-E2-09|Mechanical Loss||0||%
-E2-10|Tcomp Iron Loss||385||W
-E3-01|Control Method||0||
-E4-01|V/F2 Max Freq||50||Hz
-E4-02|V/F2 Max Voltage||400||V
-E4-03|V/F2 Base Freq||50||Hz
-E4-04|V/F2 Mid Freq||2.5||Hz
-E4-05|V/F2 Mid Voltage||28||V
+E2-01|Motor Rated FLA|1.9|27.5|37.5| A
+E2-02|Motor Rated Slip|2.9|1.7||Hz
+E2-03|No-Load Current|1.2|0|0.6| A
+E2-04|Number of Poles|4|4||pole
+E2-05|Term Resistance|9.842|0.922|0.29| Ω
+E2-06|Leak Inductance|18.2|18.2||%
+E2-07|Saturation Comp 1|0.5|0.5||
+E2-08|Saturation Comp 2|0.75|0.75||
+E2-09|Mechanical Loss|0|0||%
+E2-10|Tcomp Iron Loss|14|385||W
+E3-01|Control Method|2|0||
+E4-01|V/F2 Max Freq|60|50||Hz
+E4-02|V/F2 Max Voltage|200|400||V
+E4-03|V/F2 Base Freq|60|50||Hz
+E4-04|V/F2 Mid Freq|3|2.5||Hz
+E4-05|V/F2 Mid Voltage|11|28||V
 E4-06|V/F2 Min Freq||1.2||Hz
 E4-07|V/F2 Min Voltage||14||V
 E5-01|Motor 2 Rated FLA||19.9||A
