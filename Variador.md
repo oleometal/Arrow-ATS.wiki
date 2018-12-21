@@ -256,9 +256,43 @@ F9-01|EF0 Selection||0||
 F9-02|EF0 Detection||0||
 F9-03|EF0 Fault Action||1||
 F9-04|Trace Sample Time||0||
-
-H3-01| |||0|
-H3-02| |||220|%
+F9-05|Torq Ref/Lmt Sel||1||
+F9-06|BUS Fault Sel||1||
+H1-01|Terminal 3 Sel||23||
+H1-02|Terminal 4 Sel||102||
+H1-03|Terminal 5 Sel||3||
+H1-04|Terminal 6 Sel||4||
+H1-05|Terminal 7 Sel||6||
+H1-06|Terminal 8 Sel||8||
+H1-07|Sel External BB||0||
+H2-01|Terminal 9 Sel||0||
+H2-02|Terminal 25 Sel||7||
+H2-03|Terminal 26 Sel||2||
+H3-01|Term 13 Signal||0|0|
+H3-02|Term 13 Gain||100|220|%
+H3-03|Term 13 Bias||0||%
+H3-04|Term 16 Signal||0||
+H3-05|Term 16 Sel||0||
+H3-06|Term 16 Gain||100||%
+H3-07|Term 16 Bias||0||%
+H3-08|Term 14 Signal||2||
+H3-09|Term 14 Sel||31||
+H3-10|Term 14 Gain||100||%
+H3-11|Term 14 Bias||0||%
+H3-12|Filter Avg Time||0||sec
+H4-01|Term 21 Sel||2||
+H4-02|Term 21 Gain||1||
+H4-03|Term 21 Bias||0||%
+H4-04|Term 23 Sel||3||
+H4-05|Term 23 Gain||0.5||
+H4-06|Term 23 Bias||0||%
+H4-07|AO Level Select||0||
+H5-01|Serial Comm Adr||1||
+H5-02|Serial Baud Rate||3||
+H5-03|Serial Com Sel||1||
+H5-04|Serial Fault Sel||0||
+H5-05|Serial Flt Dfct||0||
+L1-01|MOL Fault Select||1||
 
 La inicializacion se hace con 2 wires B1-02
 
