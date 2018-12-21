@@ -1,6 +1,4 @@
-## Modelo 616G5
-## Parámetros originales del archivo C1P15_02.prm.txt 
-estos parámetros fueron configurados por el fabricante de la cnc (ojo, no son los parámetros por defecto del fabricante del variador). 
+## Parámetros Varispeed Modelo 616G5
 
 Parámetro|Descripción | Valor por Defecto del Fabricante del Variador |Configuración del Fabricante de la CNC|Configuración Retrofit|Unidad de Medida 
 -- | -- | -- | -- | -- | --
@@ -42,8 +40,8 @@ A2-29|User Parameter 29||0||h
 A2-30|User Parameter 30||0||h
 A2-31|User Parameter 31||0||h
 A2-32|User Parameter 32||0||h
-B1-01|Reference Source||2||
-B1-02|Run Source||2||
+B1-01|Reference Source||2|1|
+B1-02|Run Source||2|1|
 B1-03|Stopping Method||0||
 B1-04|Reverse Oper||0||
 B1-05|Zero-Speed Oper||0||
@@ -87,41 +85,30 @@ B7-01|Droop gain||0||%
 B7-02|Droop Delay Time||.05||sec
 B8-01|Energy Save Gain||80||%
 B8-02|Energy Save Freq||0||Hz
-B8-03|Energy Save Sel||0||
-
-
-## Parámetros Actuales en el Variador
-Solo aparecen los que se han cambiado, los demas son parametros por defecto del **fabricante del variador.**
-
-La inicializacion se hace con 2 wires B1-02
-
-Parámetro|Descripción | valor |Unidad de Medida
--- | -- | -- | --
-B1-01 |Reference Source| 1|
-B1-02 |          | 1|
-C1-01 | |2| sec
-C1-02 | |3| sec
-C1-09 | |3| sec
-C1-11 | |0.0| Hz
-E1-01 | |380| VAC
-E1-03 | |VF|
-E1-04 | |666.7| Hz
-E1-05 | |380| VAC
-E1-06 | |295.0| Hz
-E1-07 | |233.3| Hz
-E1-08 | |300| VAC
-E1-09 | |1.5| Hz
-E1-10 | |10| VAC
-E1-11 | |0.0| Hz
-E1-12 | |0.0| VAC
-E1-13 | |0.0| VAC
-E2-01 | |37.5| A
-E2-03 | |0.6| A
-E2-05 | |0.29| Ω
-H3-01 | |0|
-H3-02 | |220|%
+B8-03|Energy Save Sel||0| |
+C1-01|               || |2|sec
+C1-02| |||3| sec
+C1-09| |||3| sec
+C1-11| |||0.0| Hz
+E1-01| |||380| VAC
+E1-03| |||VF|
+E1-04| |||666.7| Hz
+E1-05| |||380| VAC
+E1-06| |||295.0| Hz
+E1-07| |||233.3| Hz
+E1-08| |||300| VAC
+E1-09| |||1.5| Hz
+E1-10| |||10| VAC
+E1-11| |||0.0| Hz
+E1-12| |||0.0| VAC
+E1-13| |||0.0| VAC
+E2-01| |||37.5| A
+E2-03| |||0.6| A
+E2-05| |||0.29| Ω
+H3-01| |||0|
+H3-02| |||220|%
  
-
+La inicializacion se hace con 2 wires B1-02
 
 ## Caracteristicas del Motor 
 Asynchronous Triphase Motor|   |   |   |  
