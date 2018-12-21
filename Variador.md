@@ -182,24 +182,62 @@ D4-02|Trim Control LvI||25||%
 D5-01|Torq Control Sel||0||
 D5-02|Torq Ref Filter||0||msec
 D5-03|Speed Limit Sel||1||
-E1-01| |||380| VAC
-E1-03| |||VF|
-E1-04| |||666.7| Hz
-E1-05| |||380| VAC
-E1-06| |||295.0| Hz
-E1-07| |||233.3| Hz
-E1-08| |||300| VAC
-E1-09| |||1.5| Hz
-E1-10| |||10| VAC
-E1-11| |||0.0| Hz
-E1-12| |||0.0| VAC
-E1-13| |||0.0| VAC
-E2-01| |||37.5| A
-E2-03| |||0.6| A
-E2-05| |||0.29| Ω
+D5-04|Speed Lmt Value||0||%
+D5-05|Speed Lmt Bias||10||%
+D5-06|Ref Hold Time||0||msec
+E1-01|Input Voltage||400|380|VAC
+E1-02|Motor Selection||1||
+E1-03|V/f Selection||15|VF|h
+E1-04|Max Frequency||800|666.7|Hz
+E1-05|Max Voltage||380|380|VAC
+E1-06|Base Frequency||400|295.0|Hz
+E1-07|Mid Frequency A||0|233.3|Hz
+E1-08|Mid Voltage A||0|300|VAC
+E1-09|Min Frequency||0|1.5|Hz
+E1-10|Min Voltage||15|10| VAC
+E1-11|Mid Frequency B||0|0.0| Hz
+E1-12|Mid Voltage B||0|0.0| VAC
+E1-13|Base Voltage||0|0.0| VAC
+E1-14|Max Frequency Select||0||
+E2-00|Motor Selection||0||-
+E2-01|Motor Rated FLA||27.5|37.5| A
+E2-02|Motor Rated Slip||1.7||Hz
+E2-03|No-Load Current||0|0.6| A
+E2-04|Number of Poles||4||pole
+E2-05|Term Resistance||0.922|0.29| Ω
+E2-06|Leak Inductance||18.2||%
+E2-07|Saturation Comp 1||0.5||
+E2-08|Saturation Comp 2||0.75||
+E2-09|Mechanical Loss||0||%
+E2-10|Tcomp Iron Loss||385||W
+E3-01|Control Method||0||
+E4-01|V/F2 Max Freq||50||Hz
+E4-02|V/F2 Max Voltage||400||V
+E4-03|V/F2 Base Freq||50||Hz
+E4-04|V/F2 Mid Freq||2.5||Hz
+E4-05|V/F2 Mid Voltage||28||V
+E4-06|V/F2 Min Freq||1.2||Hz
+E4-07|V/F2 Min Voltage||14||V
+E5-01|Motor 2 Rated FLA||19.9||A
+E5-02|Motor 2 Slip Freq||1.7||Hz
+E5-03|Motor 2 No-load I||5.6||A
+E5-04|Motor 2 # Poles||4||pole
+E5-05|Motor 2 term Ohms||0.922||Ω
+E5-06|Motor 2 Leak||19.6||%
+F1-01|PG Pulses/Rev||1024||
+F1-02|PG Fdbk Loss Sel||1||
+F1-03|PG Overspeed Sel||1||
+F1-04|PG Deviation Sel||3||
+F1-05|PG Rotation Sel||0||
+F1-06|PG Output Ratio||1||
+F1-07|PG Ramp PI/I Sel||0||
+F1-08|PG Overspd Level||115||%
+F1-09|PG Overspd Time||10||
+F1-10|PG Deviate Level||10||%
+F1-11|PG Deviate Time||0.5||sec
+
 H3-01| |||0|
 H3-02| |||220|%
- 
 
 La inicializacion se hace con 2 wires B1-02
 
