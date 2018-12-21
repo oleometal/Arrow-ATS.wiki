@@ -108,6 +108,7 @@ E2-05| |||0.29| Ω
 H3-01| |||0|
 H3-02| |||220|%
  
+
 La inicializacion se hace con 2 wires B1-02
 
 ## Caracteristicas del Motor 
