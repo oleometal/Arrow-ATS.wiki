@@ -147,6 +147,41 @@ C8-13|PWM Method||1||
 C8-14|IGBT Volt Drop||0||V
 C8-15|On-Delay Time||4||usec
 C8-16|On-Delay Comp||0||usec
+C8-17|DCCT Filter Time||0||usec
+C8-18|Pwr Angle Filt 1||20||msec
+C8-19|Pwr Angle Filt 2||60||msec
+C8-20|Simulation Mode||0||
+C8-21|Flux Observer||1||
+C8-22|Observer Comp||0.6||
+C8-23|Observer Filter||1||sec
+C8-24|Observer Volt Comp||40||
+C8-25|Observer I Time||2||msec
+C8-26|Observer Gain||1.2||
+C8-27|Inv Rate Current||27||A
+C8-28|DCCT Gain||0.918||
+C8-29|Phase SW Level||1.5||
+C8-30|Carrier in tune||2||
+C8-31|Tuning Mode Sel||0||
+D1-01|Reference 1||0||Hz
+D1-02|Reference 2||0||Hz
+D1-03|Reference 3||0||Hz
+D1-04|Reference 4||0||Hz
+D1-05|Reference 5||0||Hz
+D1-06|Reference 6||0||Hz
+D1-07|Reference 7||0||Hz
+D1-08|Reference 8||0||Hz
+D1-09|Jog Reference||6||Hz
+D2-01|Ref Upper Limit||100||%
+D2-02|Ref Lower Limit||0||%
+D3-01|Jump freq 1||0||Hz
+D3-02|Jump freq 2||0||Hz
+D3-03|Jump freq 3||0||Hz
+D3-04|Jump Bandwidth||1||Hz
+D4-01|MOP Ref Memory||0||
+D4-02|Trim Control LvI||25||%
+D5-01|Torq Control Sel||0||
+D5-02|Torq Ref Filter||0||msec
+D5-03|Speed Limit Sel||1||
 E1-01| |||380| VAC
 E1-03| |||VF|
 E1-04| |||666.7| Hz
