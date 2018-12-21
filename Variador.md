@@ -102,6 +102,51 @@ C1-09|Fast Stop Time||5|3|sec
 C1-10|Acc/Dec Units||1||
 C1-11|Acc/Dec SW Freq||0|0.0|Hz
 C2-01|SCrv Acc@ Start||2.5||sec
+C2-02|SCrv Acc@ End||0.2||sec
+C2-03|SCrv Dec@ Start||0||sec
+C2-04|SCrv Dec@ End||0||sec
+C3-01|Slip Comp Gain||0||sec
+C3-02|Slip Comp Time||2000||msec
+C3-03|Slip Comp Limit||200||%
+C3-04|Slip Comp Regen||0||
+C3-05|Flux Detect||0||
+C3-06|Output V limit||0||
+C4-01|Torq Comp Gain||0||
+C4-02|Torq Comp Time||200||msec
+C4-03|F TorqCmp@start||0||%
+C4-04|R TorqCmp@start||0||%
+C4-05|TorqCmp Delay T||10||msec
+C5-01|ASR P Gain 1||0||
+C5-01|ASR I Time 1||1||sec
+C5-03|ASR P Gain 2||0.2||
+C5-04|ASR I Time 2||1||sec
+C5-05|ASR Limit||5||%
+C5-06|ASR Delay Time||0||sec
+C5-07|ASR Gain SW Freq||0||Hz
+C5-08|ASR I Limit||400||%
+C6-01|Carrier Freq Max||10||KHz
+C6-02|Carrier Freq Min||10||KHz
+C6-03|Carrier Freq Gain||0||
+C7-01|Hunt Prev Select||0||
+C7-02|Hunt Prev Gain||1||
+C7-03|Hunt Prev Time||10||msec
+C7-04|Hunt Prev Limit||5||%
+C8-01|ACR Feedbk Gain||1||
+C8-02|ACR q Gain||0.1||
+C8-03|ACR q I Time||0||msec
+C8-04|ACR q Limit||5||%
+C8-05|ACR d Gain||0.5||
+C8-06|ACR D I Time||0||msec
+C8-07|ACR d Limit||5||%
+C8-08|AFR gain||1||
+C8-09|AFR Time||50||msec
+C8-10|AFR Limit||5||Hz
+C8-11|V Drop Comp Dly||1||sec
+C8-12|AVR Time||1000||msec
+C8-13|PWM Method||1||
+C8-14|IGBT Volt Drop||0||V
+C8-15|On-Delay Time||4||usec
+C8-16|On-Delay Comp||0||usec
 E1-01| |||380| VAC
 E1-03| |||VF|
 E1-04| |||666.7| Hz
