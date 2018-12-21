@@ -2,97 +2,92 @@
 ## Parámetros originales del archivo C1P15_02.prm.txt 
 estos parámetros fueron configurados por el fabricante de la cnc (ojo, no son los parámetros por defecto del fabricante del variador). 
 
-Parámetro|Descripción | valor |Unidad de Medida 
--- | -- | -- | --
-1|||
-"AS2U1"|||
-359|||
-6112,6112|||
-110|||
-A1-00|Select Language|4|
-A1-01|Access Level|4|
-A1-02|Control Method|0|
-A1-03|Init Parameters|0|
-A1-04|Enter Password|0|
-A1-05|Select Password|0|
-A2-01|User Parameter 1|0|h
-A2-02|User Parameter 2|0|h
-A2-03|User Parameter 3|0|h
-A2-04|User Parameter 4|0|h
-A2-05|User Parameter 5|0|h
-A2-06|User Parameter 6|0|h
-A2-07|User Parameter 7|0|h
-A2-08|User Parameter 8|0|h
-A2-09|User Parameter 9|0|h
-A2-10|User Parameter 10|0|h
-A2-11|User Parameter 11|0|h
-A2-12|User Parameter 12|0|h
-A2-13|User Parameter 13|0|h
-A2-14|User Parameter 14|0|h
-A2-15|User Parameter 15|0|h
-A2-16|User Parameter 16|0|h
-A2-17|User Parameter 17|0|h
-A2-18|User Parameter 18|0|h
-A2-19|User Parameter 19|0|h
-A2-20|User Parameter 20|0|h
-A2-21|User Parameter 21|0|h
-A2-22|User Parameter 22|0|h
-A2-23|User Parameter 23|0|h
-A2-24|User Parameter 24|0|h
-A2-25|User Parameter 25|0|h
-A2-26|User Parameter 26|0|h
-A2-27|User Parameter 27|0|h
-A2-28|User Parameter 28|0|h
-A2-29|User Parameter 29|0|h
-A2-30|User Parameter 30|0|h
-A2-31|User Parameter 31|0|h
-A2-32|User Parameter 32|0|h
-B1-01|Reference Source|2|
-B1-02|Run Source|2|
-B1-03|Stopping Method|0|
-B1-04|Reverse Oper|0|
-B1-05|Zero-Speed Oper|0|
-B1-06|Cntl Input Scan|0|
-B1-07|Cycle Extrn RUN|0|
-B1-08|RUN CMD at PRG|0| 
-B1-09|L/R Select@Drive|0|
-B2-01|DCInj Start Freq|.5|Hz
-B2-02|DCInj Current|50|%
-B2-03|DCInj Time @Start|0|sec
-B2-04|DCInj Time @Stop|.5|sec
-B2-05|DCInj P Gain|.05|
-B2-06|DCIntgl Time|100|msec
-B2-07|DCInj Limit|15|%
-B2-08|Field Comp@start|0|%
-B3-01|SpdSrch at Start|0|
-B3-02|SpdSrch Current|150|%
-B3-03|SpdSrch Dec Time|2|sec
-B3-04|SpdSrch V/F|100|%
-B4-01|Delay-ON Timer|0|sec
-B4-02|Delay-OFF Timer|0|sec
-B5-01|PID Mode|0|
-B5-02|PID Gain|1|
-B5-03|PID I Time|1|sec
-B5-04|PID I Limit|100|%
-B5-05|PID D Time|0|sec
-B5-06|PID Limit|100|%
-B5-07|PID Offset|0|%
-B5-08|PID Delay Time|0|sec
-B5-09|Output Level Sel|0|
-B5-10|Output Gain|1|
-B5-11|Output Rev Sel|0|
-B5-12|Fb los Det Sel|0|
-B5-13|Fb los Det Lvl|0|%
-B5-14|Fb los Det Time|1|sec
-B6-01|Dwell Ref @ Start|0|Hz
-B6-02|Dwell Time @ Start|0|sec
-B6-03|Dwell Ref @ Stop|0|Hz
-B6-04|Dwell Time @ Stop|0|sec
-B7-01|Droop gain|0|%
-B7-02|Droop Delay Time|.05|sec
-B8-01|Energy Save Gain|80|%
-B8-02|Energy Save Freq|0|Hz
-B8-03|Energy Save Sel|0|
+Parámetro|Descripción | Valor por Defecto del Fabricante del Variador |Configuración del Fabricante de la CNC|Unidad de Medida 
+-- | -- | -- | -- | --
+A1-00|Select Language||4|
+A1-01|Access Level||4|
+A1-02|Control Method||0|
+A1-03|Init Parameters||0|
+A1-04|Enter Password||0|
+A1-05|Select Password||0|
+A2-01|User Parameter 1||0|h
+A2-02|User Parameter 2||0|h
+A2-03|User Parameter 3||0|h
+A2-04|User Parameter 4||0|h
+A2-05|User Parameter 5||0|h
+A2-06|User Parameter 6||0|h
+A2-07|User Parameter 7||0|h
+A2-08|User Parameter 8||0|h
+A2-09|User Parameter 9||0|h
+A2-10|User Parameter 10||0|h
+A2-11|User Parameter 11||0|h
+A2-12|User Parameter 12||0|h
+A2-13|User Parameter 13||0|h
+A2-14|User Parameter 14||0|h
+A2-15|User Parameter 15||0|h
+A2-16|User Parameter 16||0|h
+A2-17|User Parameter 17||0|h
+A2-18|User Parameter 18||0|h
+A2-19|User Parameter 19||0|h
+A2-20|User Parameter 20||0|h
+A2-21|User Parameter 21||0|h
+A2-22|User Parameter 22||0|h
+A2-23|User Parameter 23||0|h
+A2-24|User Parameter 24||0|h
+A2-25|User Parameter 25||0|h
+A2-26|User Parameter 26||0|h
+A2-27|User Parameter 27||0|h
+A2-28|User Parameter 28||0|h
+A2-29|User Parameter 29||0|h
+A2-30|User Parameter 30||0|h
+A2-31|User Parameter 31||0|h
+A2-32|User Parameter 32||0|h
+B1-01|Reference Source||2|
+B1-02|Run Source||2|
+B1-03|Stopping Method||0|
+B1-04|Reverse Oper||0|
+B1-05|Zero-Speed Oper||0|
+B1-06|Cntl Input Scan||0|
+B1-07|Cycle Extrn RUN||0|
+B1-08|RUN CMD at PRG||0| 
+B1-09|L/R Select@Drive||0|
+B2-01|DCInj Start Freq||.5|Hz
+B2-02|DCInj Current||50|%
+B2-03|DCInj Time @Start||0|sec
+B2-04|DCInj Time @Stop||.5|sec
+B2-05|DCInj P Gain||.05|
+B2-06|DCIntgl Time||100|msec
+B2-07|DCInj Limit||15|%
+B2-08|Field Comp@start||0|%
+B3-01|SpdSrch at Start||0|
+B3-02|SpdSrch Current||150|%
+B3-03|SpdSrch Dec Time||2|sec
+B3-04|SpdSrch V/F||100|%
+B4-01|Delay-ON Timer||0|sec
+B4-02|Delay-OFF Timer||0|sec
+B5-01|PID Mode||0|
+B5-02|PID Gain||1|
+B5-03|PID I Time||1|sec
+B5-04|PID I Limit||100|%
+B5-05|PID D Time||0|sec
+B5-06|PID Limit||100|%
+B5-07|PID Offset||0|%
+B5-08|PID Delay Time||0|sec
+B5-09|Output Level Sel||0|
+B5-10|Output Gain||1|
+B5-11|Output Rev Sel||0|
+B5-12|Fb los Det Sel||0|
+B5-13|Fb los Det Lvl||0|%
+B5-14|Fb los Det Time||1|sec
+B6-01|Dwell Ref @ Start||0|Hz
+B6-02|Dwell Time @ Start||0|sec
+B6-03|Dwell Ref @ Stop||0|Hz
+B6-04|Dwell Time @ Stop||0|sec
+B7-01|Droop gain||0|%
+B7-02|Droop Delay Time||.05|sec
+B8-01|Energy Save Gain||80|%
+B8-02|Energy Save Freq||0|Hz
+B8-03|Energy Save Sel||0|
 
 
 ## Parámetros Actuales en el Variador
