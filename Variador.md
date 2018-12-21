@@ -86,10 +86,22 @@ B7-02|Droop Delay Time||.05||sec
 B8-01|Energy Save Gain||80||%
 B8-02|Energy Save Freq||0||Hz
 B8-03|Energy Save Sel||0| |
-C1-01|               || |2|sec
-C1-02| |||3| sec
-C1-09| |||3| sec
-C1-11| |||0.0| Hz
+B8-04|Energy Save Gain||0||
+B8-05|Energy Save F,T||0||sec
+B9-01|Zero Servo Gain||5||
+B9-02|Zero Servo Count||10||
+C1-01|Accel Time 1||4|2|sec
+C1-02|Decel Time 1||4|3|sec
+C1-03|Accel Time 2||10||sec
+C1-04|Decel Time 2||10||sec
+C1-05|Accel Time 3||10||sec
+C1-06|Decel Time 3||10||sec
+C1-07|Accel Time 4||10||sec
+C1-08|Decel Time 4||10||sec
+C1-09|Fast Stop Time||5|3|sec
+C1-10|Acc/Dec Units||1||
+C1-11|Acc/Dec SW Freq||0|0.0|Hz
+C2-01|SCrv Acc@ Start||2.5||sec
 E1-01| |||380| VAC
 E1-03| |||VF|
 E1-04| |||666.7| Hz
