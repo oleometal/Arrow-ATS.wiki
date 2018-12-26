@@ -303,16 +303,16 @@ L2-06|KEB Decel Rate|0|0||%
 L3-01|StallP Accel Sel|1|0||
 L3-02|StallP Accel Lvl|150|170||%
 L3-03|StallP CHP Lvl|50|50||%
-L3-04|StallP Decel Sel||0||
-L3-05|StallP Run Sel||1||
-L3-06|StallP Run Level||160||%
+L3-04|StallP Decel Sel|1|0||
+L3-05|StallP Run Sel|1|1||
+L3-06|StallP Run Level|160|160||%
 L3-07|StallP Gain||1||
 L3-08|StallP lntg Time||100||msec
-L4-01|Spd Agree Level||0||Hz
+L4-01|Spd Agree Level|0|0||Hz
 L4-02|Spd Agree Width|2||Hz
-L4-03|Spd Agree Lvl+||0||Hz
-L4-04|Spd Agree Wdth +||2||Hz
-L4-05|Ref Loss Sel||0||
+L4-03|Spd Agree Lvl+|0|0||Hz
+L4-04|Spd Agree Wdth +|2|2||Hz
+L4-05|Ref Loss Sel|0|0||
 L5-01|Num of Restarts|0||times
 L5-02|Restart Sel||0||
 L5-03|Max Restart Time||10||sec
