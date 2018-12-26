@@ -314,23 +314,23 @@ L4-03|Spd Agree Lvl+|0|0||Hz
 L4-04|Spd Agree Wdth +|2|2||Hz
 L4-05|Ref Loss Sel|0|0||
 L5-01|Num of Restarts|0||times
-L5-02|Restart Sel||0||
+L5-02|Restart Sel|0|0||
 L5-03|Max Restart Time||10||sec
-L6-01|Torq Det1 Sel||2||
-L6-02|Torq Det1 Lvl||160||%
-L6-03|Torq Det1 Time||0.1||sec
-L6-04|Torq Det2 Sel||4||
-L6-05|Torq Det2 Lvl||195||%
-L6-06|Torq Det2 Time||1||sec
-L7-01|Torq Limit Fwd||200||%
-L7-02|Torq Limit Rev||200||%
-L7-03|Torq Lmt Fwd Rgn||200||%
-L7-04|Torq Lmt Rev Rgn||200||%
+L6-01|Torq Det1 Sel|0|2||
+L6-02|Torq Det1 Lvl|150|160||%
+L6-03|Torq Det1 Time|0.1|0.1||sec
+L6-04|Torq Det2 Sel|0|4||
+L6-05|Torq Det2 Lvl|150|195||%
+L6-06|Torq Det2 Time|0.1|1||sec
+L7-01|Torq Limit Fwd|200|200||%
+L7-02|Torq Limit Rev|200|200||%
+L7-03|Torq Lmt Fwd Rgn|200|200||%
+L7-04|Torq Lmt Rev Rgn|200|200||%
 L7-05|Torq Limit Gain||2||
 L7-06|Torq Limit Time||200||msec
-L8-01|DB Resistor Prot||0||
-L8-02|OH Pre-Alarm Lvl||95||deg
-L8-03|OH Pre-Alarm Sel||3||
+L8-01|DB Resistor Prot|0|0||
+L8-02|OH Pre-Alarm Lvl|95|95||deg
+L8-03|OH Pre-Alarm Sel|3|3||
 L8-04|OH1 Fault Level||105||deg
 L8-05|Ph Loss In Sel|0|1||
 L8-06|Ph Loss In Lvl||7.5||%
