@@ -315,52 +315,52 @@ L4-04|Spd Agree Wdth +|2|2|2|Hz
 L4-05|Ref Loss Sel|0|0|0|
 L5-01|Num of Restarts|0|0|0|times
 L5-02|Restart Sel|0|0|0|
-L5-03|Max Restart Time||10||sec
-L6-01|Torq Det1 Sel|0|2||
-L6-02|Torq Det1 Lvl|150|160||%
-L6-03|Torq Det1 Time|0.1|0.1||sec
-L6-04|Torq Det2 Sel|0|4||
-L6-05|Torq Det2 Lvl|150|195||%
-L6-06|Torq Det2 Time|0.1|1||sec
-L7-01|Torq Limit Fwd|200|200||%
-L7-02|Torq Limit Rev|200|200||%
-L7-03|Torq Lmt Fwd Rgn|200|200||%
-L7-04|Torq Lmt Rev Rgn|200|200||%
-L7-05|Torq Limit Gain||2||
-L7-06|Torq Limit Time||200||msec
-L8-01|DB Resistor Prot|0|0||
-L8-02|OH Pre-Alarm Lvl|95|95||deg
-L8-03|OH Pre-Alarm Sel|3|3||
-L8-04|OH1 Fault Level||105||deg
-L8-05|Ph Loss In Sel|0|1||
-L8-06|Ph Loss In Lvl||7.5||%
-L8-07|Ph Loss Out Sel|0|0||
-L8-08|Ph Loss Out Lvl||5||%
-L8-09|Short Circuit Sel||1||
-L8-10|Ground Fault Sel|1|1||
-L8-11|Inverter OL Sel||1||
-L8-12|AVR Selection||1||
-L8-13|Test Mode||0||
-L8-14|UV3 Select||1||
-L8-15|Low Spd OL2 Freq||6||
-L8-16|OL2 0Hz Gain||50||
-L8-17|L-Spd IGBT Prtct|1|0||
-L8-18|L-Spd Carrier F||4||KHz
-L8-19|OL2 Chara@ L-Spd|0|1||
-O1-01|Monitor Select|6|6||
-O1-02|Power-On Monitor|1|2||
-O1-03|Display Scaling|0|0||
-O1-04|Display Units|0|0||
-O1-05|Address Display|0|0||
-O2-01|LOCAL/REMOTE Key|1|1||
-O2-02|Oper STOP Key|1|1||
-O2-03|User Defaults|0|0||
-O2-04|Inverter Model #|0|40||h
-O2-05|Operator M.O.P.|0|0||
-O2-06|Oper Detection|0|0||
-O2-07|Elapsed Time Set|0|0||hour
-O2-08|Elapsed Time Run|0|0||
-O2-09|Init Model Sel|0|2||
+L5-03|Max Restart Time|10|10|10|sec
+L6-01|Torq Det1 Sel|0|2|2|
+L6-02|Torq Det1 Lvl|150|160|160|%
+L6-03|Torq Det1 Time|0.1|0.1|0.1|sec
+L6-04|Torq Det2 Sel|0|4|4|
+L6-05|Torq Det2 Lvl|150|195|195|%
+L6-06|Torq Det2 Time|0.1|1|1|sec
+L7-01|Torq Limit Fwd|200|200|200|%
+L7-02|Torq Limit Rev|200|200|200|%
+L7-03|Torq Lmt Fwd Rgn|200|200|200|%
+L7-04|Torq Lmt Rev Rgn|200|200|200|%
+L7-05|Torq Limit Gain||2|2|
+L7-06|Torq Limit Time||200|200|msec
+L8-01|DB Resistor Prot|0|0|0|
+L8-02|OH Pre-Alarm Lvl|95|95|95|deg
+L8-03|OH Pre-Alarm Sel|3|3|3|
+L8-04|OH1 Fault Level||105|105|deg
+L8-05|Ph Loss In Sel|0|1|1|
+L8-06|Ph Loss In Lvl||7.5|7.5|%
+L8-07|Ph Loss Out Sel|0|0|0|
+L8-08|Ph Loss Out Lvl||5|5|%
+L8-09|Short Circuit Sel||1|1|
+L8-10|Ground Fault Sel|1|1|1|
+L8-11|Inverter OL Sel||1|1|
+L8-12|AVR Selection||1|1|
+L8-13|Test Mode||0|0|
+L8-14|UV3 Select||1|1|
+L8-15|Low Spd OL2 Freq||6|6|
+L8-16|OL2 0Hz Gain||50|50|
+L8-17|L-Spd IGBT Prtct|1|0|0|
+L8-18|L-Spd Carrier F||4|4|KHz
+L8-19|OL2 Chara@ L-Spd|0|1|1|
+O1-01|Monitor Select|6|6|6|
+O1-02|Power-On Monitor|1|2|2|
+O1-03|Display Scaling|0|0|0|
+O1-04|Display Units|0|0|0|
+O1-05|Address Display|0|0|0|
+O2-01|LOCAL/REMOTE Key|1|1|1|
+O2-02|Oper STOP Key|1|1|1|
+O2-03|User Defaults|0|0|0|
+O2-04|Inverter Model #|0|40|40|h
+O2-05|Operator M.O.P.|0|0|0|
+O2-06|Oper Detection|0|0|0|
+O2-07|Elapsed Time Set|0|0|0|hour
+O2-08|Elapsed Time Run|0|0|0|
+O2-09|Init Model Sel|0|2|2|
 
 La inicializacion se hace con 2 wires B1-02
 
