@@ -190,7 +190,7 @@ E1-02|Motor Selection|0|1||
 E1-03|V/f Selection|F|15|F|h
 E1-04|Max Frequency|60|800|800.0|Hz
 E1-05|Max Voltage|200|380|380|VAC
-E1-06|Base Frequency|60|400|295.0|Hz
+E1-06|Base Frequency|60|400|400|Hz
 E1-07|Mid Frequency A|3|0|233.3|Hz
 E1-08|Mid Voltage A|11|0|300|VAC
 E1-09|Min Frequency|0.5|0|1.5|Hz
