@@ -198,123 +198,123 @@ E1-10|Min Voltage|2|15|10| VAC
 E1-11|Mid Frequency B|0|0|0.0| Hz
 E1-12|Mid Voltage B|0|0|0.0| VAC
 E1-13|Base Voltage|0|0|0.0| VAC
-E1-14|Max Frequency Select||0||
-E2-00|Motor Selection||0||-
-E2-01|Motor Rated FLA|1.9|27.5|37.5| A
-E2-02|Motor Rated Slip|2.9|1.7||Hz
-E2-03|No-Load Current|1.2|0|0.6| A
-E2-04|Number of Poles|4|4||pole
-E2-05|Term Resistance|9.842|0.922|0.29| Ω
-E2-06|Leak Inductance|18.2|18.2||%
-E2-07|Saturation Comp 1|0.5|0.5||
-E2-08|Saturation Comp 2|0.75|0.75||
-E2-09|Mechanical Loss|0|0||%
-E2-10|Tcomp Iron Loss|14|385||W
-E3-01|Control Method|2|0||
-E4-01|V/F2 Max Freq|60|50||Hz
-E4-02|V/F2 Max Voltage|200|400||V
-E4-03|V/F2 Base Freq|60|50||Hz
-E4-04|V/F2 Mid Freq|3|2.5||Hz
-E4-05|V/F2 Mid Voltage|11|28||V
-E4-06|V/F2 Min Freq|0.5|1.2||Hz
-E4-07|V/F2 Min Voltage|2|14||V
-E5-01|Motor 2 Rated FLA|1.9|19.9||A
-E5-02|Motor 2 Slip Freq|2.9|1.7||Hz
-E5-03|Motor 2 No-load I|1.2|5.6||A
-E5-04|Motor 2 # Poles|4|4||pole
-E5-05|Motor 2 term Ohms|9.842|0.922||Ω
-E5-06|Motor 2 Leak|18.2|19.6||%
-F1-01|PG Pulses/Rev|600|1024||
-F1-02|PG Fdbk Loss Sel|1|1||
-F1-03|PG Overspeed Sel|1|1||
-F1-04|PG Deviation Sel|3|3||
-F1-05|PG Rotation Sel|0|0||
-F1-06|PG Output Ratio|1|1||
-F1-07|PG Ramp PI/I Sel|0|0||
-F1-08|PG Overspd Level|115|115||%
-F1-09|PG Overspd Time|0|10||
-F1-10|PG Deviate Level|10|10||%
-F1-11|PG Deviate Time|0.5|0.5||sec
-F1-12|PG# Gear Teeth 1|0|0||
-F1-13|PG# Gear Teeth 2|0|0||
-F1-14|PGO Detect Time|2|2||sec
-F1-15|Spd Detection Filter Select||0||
-F2-01|AI-14 Input Sel|0|0||
-F3-01|DI Input|0|0||
-F4-01|AO Ch1 Select|2|2||
-F4-02|AO Ch1 Gain|1|1||
-F4-03|AO Ch2 Select|3|3||
-F4-04|AO Ch2 Gain|0.5|0.5||
-F4-05|AO Ch1 Bias|0|0||%
-F4-06|AO Ch2 Bias|0|0||%
-F5-01|DO-02 Ch1 Select|0|0||h
-F5-02|DO-02 Ch2 Select|1|1||h
-F6-01|DO-08 Selection|0|0||
-F7-01|PO-36F Selection|1|1||
-F8-01|E-15 Det Sel|1|1||
-F9-01|EF0 Selection|0|0||
-F9-02|EF0 Detection|0|0||
-F9-03|EF0 Fault Action|1|1||
-F9-04|Trace Sample Time|0|0||
-F9-05|Torq Ref/Lmt Sel|1|1||
-F9-06|BUS Fault Sel|1|1||
-H1-01|Terminal 3 Sel|24|23||
-H1-02|Terminal 4 Sel|14|102||
-H1-03|Terminal 5 Sel|3|3||
-H1-04|Terminal 6 Sel|4|4||
-H1-05|Terminal 7 Sel|6|6||
-H1-06|Terminal 8 Sel|8|8||
-H1-07|Sel External BB||0||
-H2-01|Terminal 9 Sel|0|0||
-H2-02|Terminal 25 Sel|1|7||
-H2-03|Terminal 26 Sel|2|2||
+E1-14|Max Frequency Select|0|0|0|
+E2-00|Motor Selection|0|0|0|-
+E2-01|Motor Rated FLA|1.9|27.5|27.5| A
+E2-02|Motor Rated Slip|2.9|2.9||Hz
+E2-03|No-Load Current|1.2|0|0| A
+E2-04|Number of Poles|4|4|4|pole
+E2-05|Term Resistance|9.842|0.922|0.922| Ω
+E2-06|Leak Inductance|18.2|18.2|18.2|%
+E2-07|Saturation Comp 1|0.5|0.5|0.5|
+E2-08|Saturation Comp 2|0.75|0.75|0.75|
+E2-09|Mechanical Loss|0|0|0|%
+E2-10|Tcomp Iron Loss|14|385|385|W
+E3-01|Control Method|2|0|0|
+E4-01|V/F2 Max Freq|60|50|50|Hz
+E4-02|V/F2 Max Voltage|200|400|400|V
+E4-03|V/F2 Base Freq|60|50|50|Hz
+E4-04|V/F2 Mid Freq|3|2.5|2.5|Hz
+E4-05|V/F2 Mid Voltage|11|28|28|V
+E4-06|V/F2 Min Freq|0.5|1.2|1.2|Hz
+E4-07|V/F2 Min Voltage|2|14|14|V
+E5-01|Motor 2 Rated FLA|1.9|19.9|19.9|A
+E5-02|Motor 2 Slip Freq|2.9|1.7|1.7|Hz
+E5-03|Motor 2 No-load I|1.2|5.6|5.6|A
+E5-04|Motor 2 # Poles|4|4|4|pole
+E5-05|Motor 2 term Ohms|9.842|0.9842||Ω
+E5-06|Motor 2 Leak|18.2|19.6|19.6|%
+F1-01|PG Pulses/Rev|600|1024|1024|
+F1-02|PG Fdbk Loss Sel|1|1|1|
+F1-03|PG Overspeed Sel|1|1|1|
+F1-04|PG Deviation Sel|3|3|3|
+F1-05|PG Rotation Sel|0|0|0|
+F1-06|PG Output Ratio|1|1|1|
+F1-07|PG Ramp PI/I Sel|0|0|0|
+F1-08|PG Overspd Level|115|115|115|%
+F1-09|PG Overspd Time|0|10|10|
+F1-10|PG Deviate Level|10|10|10|%
+F1-11|PG Deviate Time|0.5|0.5|0.5|sec
+F1-12|PG# Gear Teeth 1|0|0|0|
+F1-13|PG# Gear Teeth 2|0|0|0|
+F1-14|PGO Detect Time|2|2|2|sec
+F1-15|Spd Detection Filter Select|0|0|0|
+F2-01|AI-14 Input Sel|0|0|0|
+F3-01|DI Input|0|0|0|
+F4-01|AO Ch1 Select|2|2|2|
+F4-02|AO Ch1 Gain|1|1|1|
+F4-03|AO Ch2 Select|3|3|3|
+F4-04|AO Ch2 Gain|0.5|0.5|0.5|
+F4-05|AO Ch1 Bias|0|0|0|%
+F4-06|AO Ch2 Bias|0|0|0|%
+F5-01|DO-02 Ch1 Select|0|0|0|h
+F5-02|DO-02 Ch2 Select|1|1|1|h
+F6-01|DO-08 Selection|0|0|0|
+F7-01|PO-36F Selection|1|1|1|
+F8-01|E-15 Det Sel|1|1|1|
+F9-01|EF0 Selection|0|0|0|
+F9-02|EF0 Detection|0|0|0|
+F9-03|EF0 Fault Action|1|1|1|
+F9-04|Trace Sample Time|0|0|0|
+F9-05|Torq Ref/Lmt Sel|1|1|1|
+F9-06|BUS Fault Sel|1|1|1|
+H1-01|Terminal 3 Sel|24|23|23|
+H1-02|Terminal 4 Sel|14|102|102|
+H1-03|Terminal 5 Sel|3|3|3|
+H1-04|Terminal 6 Sel|4|4|4|
+H1-05|Terminal 7 Sel|6|6|6|
+H1-06|Terminal 8 Sel|8|8|8|
+H1-07|Sel External BB|0|0|0|
+H2-01|Terminal 9 Sel|0|0|0|
+H2-02|Terminal 25 Sel|1|7|7|
+H2-03|Terminal 26 Sel|2|2|2|
 H3-01|Term 13 Signal|0|0|0|
 H3-02|Term 13 Gain|100|100|220|%
-H3-03|Term 13 Bias|0|0||%
+H3-03|Term 13 Bias|0|0|0|%
 H3-04|Term 16 Signal|0|0|0|
 H3-05|Term 16 Sel|0|0|0|
-H3-06|Term 16 Gain|100|100||%
-H3-07|Term 16 Bias|0|0||%
-H3-08|Term 14 Signal|2|2||
-H3-09|Term 14 Sel|1F|31||
-H3-10|Term 14 Gain|100|100||%
-H3-11|Term 14 Bias|0|0||%
-H3-12|Filter Avg Time|0|0||sec
-H4-01|Term 21 Sel|2|2||
-H4-02|Term 21 Gain|1|1||
-H4-03|Term 21 Bias|0|0||%
-H4-04|Term 23 Sel|3|3||
-H4-05|Term 23 Gain|0.5|0.5||
-H4-06|Term 23 Bias|0|0||%
-H4-07|AO Level Select|0|0||
-H5-01|Serial Comm Adr|1F|1||
-H5-02|Serial Baud Rate|3|3||
-H5-03|Serial Com Sel|0|1||
-H5-04|Serial Fault Sel|3|0||
-H5-05|Serial Flt Dfct|1|0||
-L1-01|MOL Fault Select|1|1||
-L1-02|MOL Time Const|1|1||min
-L2-01|PwrL Selection|0|0||
-L2-02|PwrL Ridethru t|0.7|2||sec
-L2-03|PwrL Baseblock t|0.5|0.7||sec
-L2-04|PwrL V/V Ramp t|0.3|0.3||sec
-L2-05|PUV Det Level|190|420||V
-L2-06|KEB Decel Rate|0|0||%
-L3-01|StallP Accel Sel|1|0||
-L3-02|StallP Accel Lvl|150|170||%
-L3-03|StallP CHP Lvl|50|50||%
-L3-04|StallP Decel Sel|1|0||
-L3-05|StallP Run Sel|1|1||
-L3-06|StallP Run Level|160|160||%
-L3-07|StallP Gain||1||
-L3-08|StallP lntg Time||100||msec
-L4-01|Spd Agree Level|0|0||Hz
-L4-02|Spd Agree Width|2||Hz
-L4-03|Spd Agree Lvl+|0|0||Hz
-L4-04|Spd Agree Wdth +|2|2||Hz
-L4-05|Ref Loss Sel|0|0||
-L5-01|Num of Restarts|0||times
-L5-02|Restart Sel|0|0||
+H3-06|Term 16 Gain|100|100|100|%
+H3-07|Term 16 Bias|0|0|0|%
+H3-08|Term 14 Signal|2|2|2|
+H3-09|Term 14 Sel|1F|31|31|
+H3-10|Term 14 Gain|100|100|100|%
+H3-11|Term 14 Bias|0|0|0|%
+H3-12|Filter Avg Time|0|0|0|sec
+H4-01|Term 21 Sel|2|2|2|
+H4-02|Term 21 Gain|1|1|1|
+H4-03|Term 21 Bias|0|0|0|%
+H4-04|Term 23 Sel|3|3|3|
+H4-05|Term 23 Gain|0.5|0.5|0.5|
+H4-06|Term 23 Bias|0|0|0|%
+H4-07|AO Level Select|0|0|0|
+H5-01|Serial Comm Adr|1F|1|1|
+H5-02|Serial Baud Rate|3|3|3|
+H5-03|Serial Com Sel|0|1|1|
+H5-04|Serial Fault Sel|3|0|0|
+H5-05|Serial Flt Dfct|1|0|0|
+L1-01|MOL Fault Select|1|1|1|
+L1-02|MOL Time Const|1|1|1|min
+L2-01|PwrL Selection|0|0|0|
+L2-02|PwrL Ridethru t|0.7|2|2|sec
+L2-03|PwrL Baseblock t|0.5|0.7|0.7|sec
+L2-04|PwrL V/V Ramp t|0.3|0.3|0.3|sec
+L2-05|PUV Det Level|190|420|420|V
+L2-06|KEB Decel Rate|0|0|0|%
+L3-01|StallP Accel Sel|1|0|0|
+L3-02|StallP Accel Lvl|150|170|170|%
+L3-03|StallP CHP Lvl|50|50|50|%
+L3-04|StallP Decel Sel|1|0|0|
+L3-05|StallP Run Sel|1|1|1|
+L3-06|StallP Run Level|160|160|160|%
+L3-07|StallP Gain|1|1|1|
+L3-08|StallP lntg Time|100|100|100|msec
+L4-01|Spd Agree Level|0|0|0|Hz
+L4-02|Spd Agree Width|2|2|2|Hz
+L4-03|Spd Agree Lvl+|0|0|0|Hz
+L4-04|Spd Agree Wdth +|2|2|2|Hz
+L4-05|Ref Loss Sel|0|0|0|
+L5-01|Num of Restarts|0|0|0|times
+L5-02|Restart Sel|0|0|0|
 L5-03|Max Restart Time||10||sec
 L6-01|Torq Det1 Sel|0|2||
 L6-02|Torq Det1 Lvl|150|160||%
