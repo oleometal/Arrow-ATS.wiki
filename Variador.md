@@ -193,7 +193,7 @@ E1-05|Max Voltage|200|380|380|VAC
 E1-06|Base Frequency|60|400|400|Hz
 E1-07|Mid Frequency A|3|0|0|Hz
 E1-08|Mid Voltage A|11|0|0|VAC
-E1-09|Min Frequency|0.5|0|1.5|Hz
+E1-09|Min Frequency|0.5|0|0|Hz
 E1-10|Min Voltage|2|15|10| VAC
 E1-11|Mid Frequency B|0|0|0.0| Hz
 E1-12|Mid Voltage B|0|0|0.0| VAC
