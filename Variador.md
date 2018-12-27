@@ -188,7 +188,7 @@ D5-06|Ref Hold Time|0|0||msec
 E1-01|Input Voltage|200|400|400|VAC
 E1-02|Motor Selection|0|1||
 E1-03|V/f Selection|F|15|F|h
-E1-04|Max Frequency|60|800|666.7|Hz
+E1-04|Max Frequency|60|800|800.0|Hz
 E1-05|Max Voltage|200|380|380|VAC
 E1-06|Base Frequency|60|400|295.0|Hz
 E1-07|Mid Frequency A|3|0|233.3|Hz
