@@ -269,7 +269,7 @@ H2-01|Terminal 9 Sel|0|0|0|
 H2-02|Terminal 25 Sel|1|7|7|
 H2-03|Terminal 26 Sel|2|2|2|
 H3-01|Term 13 Signal|0|0|0|
-H3-02|Term 13 Gain|100|100|220|%
+H3-02|Term 13 Gain|100|100|680|%
 H3-03|Term 13 Bias|0|0|0|%
 H3-04|Term 16 Signal|0|0|0|
 H3-05|Term 16 Sel|0|0|0|
