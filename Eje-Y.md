@@ -6,26 +6,28 @@ Tipo|Pin|Cable|Nombre de Señal|Grupo|Función|Conexión I/O
 Digital output|32|NULO|ALM- |Mechatrolink|Turns OFF when an error is detected|8 Arduino8
 
 ## Códigos de Configuración 
-Parámetro|Función|Valor de Fabrica ServoPack|Valor Biesse|Nuevo Valor Retrofit
+Parámetro|Función|Valor de Fabrica ServoPack|Valor Fabricante Maquina|Nuevo Valor Retrofit
 ----|---|-----|---------------|---- 
 Fn000|Alarm traceback data display|0 - A02 |0 - A02  |0 - A02
 Fn001|Rigidity setting during online autotuning | | d.0004 | 
-Fn002| JOG mode operation| |  | 
-Fn003| | |  | 
-Fn004| | |  | 
-Fn005| | |  | 
-Fn006| | |  | 
-Fn007| | |  | 
-Fn008| | |  | 
-Fn009| | |  | 
-Fn00A| | |  | 
-Fn00B| | |  | 
-Fn00C| | |  | 
-Fn00D| | |  | 
-Fn00E| | |  | 
-Fn00F| | |  | 
-Fn010| | |  | 
-Fn011| | |  | 
-Fn012| | |  | 
-Fn013| | |  | 
-Fn014| | |  | 
+Fn002| JOG mode operation| |JOG  | 
+Fn003|Zero-point search mode | | CSr | 
+Fn004| Fixed parameter| |  | 
+Fn005|Parameter setting initialization | |P. in it  | 
+Fn006|Alarm traceback data clear | |  | 
+Fn007|Writing to EEPROM moment of inertia ratio data obtained from online
+autotuning | |  | 
+Fn008|Absolute encoder multiturn reset and encoder alarm reset | |  | 
+Fn009| Automatic tuning of analog (speed, torque) reference offset| |  | 
+Fn00A|Manual adjustment of speed reference offset | |  | 
+Fn00B|Manual adjustment of torque reference offset | |  | 
+Fn00C|Manual zero-adjustment of analog monitor output | |  | 
+Fn00D|Manual gain-adjustment of analog monitor output | |  | 
+Fn00E| Automatic offset-adjustment of motor current detection signal| |  | 
+Fn00F| Manual offset-adjustment of motor current detection signal| |  | 
+Fn010|Password setting (protects parameters from being changed) | |  | 
+Fn011|Motor models display  | |  | 
+Fn012|Software version display | |  | 
+Fn013|Multiturn limit setting change when a Multiturn Limit Disagreement Alarm
+(A.CC) occurs | |  | 
+Fn014|Application module detection results clear | |  | 
