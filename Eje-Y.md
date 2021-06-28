@@ -29,3 +29,20 @@ Fn011|Motor models display  | | F.0203 |
 Fn012|Software version display | | r.0014 | 
 Fn013|Multiturn limit setting change when a Multiturn Limit Disagreement Alarm (A.CC) occurs | |no op  | 
 Fn014|Application module detection results clear | | o. in it | 
+Pn000|Function Selection Basic Switches|0000|n.0010|
+Pn001|Function Selection Application Switches||n.0000|
+Pn002|Function Selection Application Switches||n.0000|
+Pn003|Function Selection Application Switches||n.0002|
+Pn001||||
+Pn001||||
+Pn001||||
+Pn001||||
+Pn001||||
+Pn001||||
+Pn001||||
+Pn001||||
+Pn001||||
+Pn001||||
+Pn001||||
+Pn001||||
+Pn001||||
