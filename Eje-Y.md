@@ -23,9 +23,9 @@ Fn00B|Manual adjustment of torque reference offset | | tr9 -0002 |
 Fn00C|Manual zero-adjustment of analog monitor output | | Chi_o -0008| 
 Fn00D|Manual gain-adjustment of analog monitor output | | Chi_G -0003 | 
 Fn00E| Automatic offset-adjustment of motor current detection signal| |Cur_o  | 
-Fn00F| Manual offset-adjustment of motor current detection signal| |  | 
-Fn010|Password setting (protects parameters from being changed) | |  | 
-Fn011|Motor models display  | |  | 
-Fn012|Software version display | |  | 
-Fn013|Multiturn limit setting change when a Multiturn Limit Disagreement Alarm (A.CC) occurs | |  | 
-Fn014|Application module detection results clear | |  | 
+Fn00F| Manual offset-adjustment of motor current detection signal| | Cul_o -0023 | 
+Fn010|Password setting (protects parameters from being changed) | | P.0000 | 
+Fn011|Motor models display  | | F.0203 | 
+Fn012|Software version display | | r.0014 | 
+Fn013|Multiturn limit setting change when a Multiturn Limit Disagreement Alarm (A.CC) occurs | |no op  | 
+Fn014|Application module detection results clear | | o. in it | 
