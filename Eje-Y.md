@@ -127,6 +127,25 @@ Un002|||0000|
 Un003|||09557|
 Un004|||00210|
 Un005||[1.][bit_abajo_izq,bit_arriba_derecha][bit_arriba_izq, bit_arriba_derecha][bit_abajo_izq, bit_abajo_derecha][bit_arriba_izq, bit_arriba_derecha]|
+Un006|||[1.][bit_arriba_derecha][bit_arriba_izq, bit_arriba_derecha][bit_arriba_izq, bit_arriba_derecha][bit_abajo_izq,bit_arriba_derecha]|
+Un007|||0000|
+Un008|||0000|
+Un009|||00000|
+Un00A|||00000|
+Un00B|||00000|
+Un00C|||H.0000|
+Un00D|||H.0000|
+Un100|||[1.][bit_abajo_izq, bit_abajo_derecha][bit_abajo_izq, bit_abajo_derecha][bit_arriba_izq,bit_abajo_derecha][bit_arriba_izq,bit_abajo_derecha]|
+Un101|||[1.][bit_abajo_izq, bit_abajo_derecha][bit_abajo_izq, bit_abajo_derecha][bit_abajo_izq, bit_abajo_derecha][bit_abajo_izq, bit_abajo_derecha]|
+Un102|||[1.][bit_arriba_izq,bit_abajo_derecha][bit_abajo_izq, bit_abajo_derecha][bit_abajo_izq, bit_abajo_derecha][bit_arriba_izq, bit_arriba_derecha]|
+Un103|||00000|
+Un||||
+Un||||
+Un||||
+Un||||
+Un||||
+Un||||
+Un||||
 Un||||
 Un||||
 Un||||
