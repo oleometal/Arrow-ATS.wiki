@@ -139,15 +139,5 @@ Un100|||[1.][bit_abajo_izq, bit_abajo_derecha][bit_abajo_izq, bit_abajo_derecha]
 Un101|||[1.][bit_abajo_izq, bit_abajo_derecha][bit_abajo_izq, bit_abajo_derecha][bit_abajo_izq, bit_abajo_derecha][bit_abajo_izq, bit_abajo_derecha]|
 Un102|||[1.][bit_arriba_izq,bit_abajo_derecha][bit_abajo_izq, bit_abajo_derecha][bit_abajo_izq, bit_abajo_derecha][bit_arriba_izq, bit_arriba_derecha]|
 Un103|||00000|
-Un||||
-Un||||
-Un||||
-Un||||
-Un||||
-Un||||
-Un||||
-Un||||
-Un||||
-Un||||
-Un||||
-Un||||
+Un104|||00000|
+
